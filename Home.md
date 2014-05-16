@@ -12,13 +12,13 @@ Welcome to the Allure Framework wiki!
 * Contributing and Developing
 * FAQ and Troubleshooting
 
-# Intro
+## Intro
 
-# Usage
+## Usage
 
-# Glossary
+## Glossary
 
-# Tools based on Allure
+## Tools based on Allure
 
 * Allure Maven Plugin
 * Allure Command Line Interface
