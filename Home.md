@@ -14,10 +14,9 @@ Welcome to the Allure Framework wiki!
 
 ## Allure Idioms
 * [Intro](https://github.com/allure-framework/allure-core/wiki/Intro)
+* [Glossary](https://github.com/allure-framework/allure-core/wiki/Glossary)
 
 ## Usage
-
-## Glossary
 
 ## Tools based on Allure
 
