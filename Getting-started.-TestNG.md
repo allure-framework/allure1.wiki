@@ -65,5 +65,26 @@ then run
 mvn clean test
 ~~~
 
+### With Ant
+
+~~~xml
+<target name="test" depends="test-compile" description="Run the tests">
+    <taskdef name="testng" classname="org.testng.TestNGAntTask">
+        <classpath>
+            <path refid="lib.path.id"/>
+        </classpath>
+    </taskdef>
+    <testng workingDir="${build.report}" outputdir="${build.report}" listeners="ru.yandex.qatools.allure.testng.AllureTestListener">
+        <jvmarg value="-javaagent:${ivy.lib.dir}/aspectjweaver-${aspectj.version}.jar"/>
+        <classpath>
+            <pathelement location="${build.compile}"/>
+            <pathelement location="${build.test-compile}"/>
+            <path refid="lib.path.id"/>
+        </classpath>
+        <classfileset dir="${build.test-compile}" includes="**/*.class" />
+    </testng>
+</target>
+~~~xml
+
 ### Example
 see more at https://github.com/allure-framework/allure-testng-example
