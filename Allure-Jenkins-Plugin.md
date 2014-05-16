@@ -1,0 +1,1 @@
+## Allure Jenkins Plugin
