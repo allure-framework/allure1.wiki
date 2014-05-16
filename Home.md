@@ -1,6 +1,5 @@
 Welcome to the Allure Framework wiki!
 
-* Download and Install
 * Getting started
   * JUnit
   * TestNG
