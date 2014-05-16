@@ -11,10 +11,10 @@ Allure report can be generated for any JUnit test. First step you need to get te
 Add to your *pom.xml*
 ~~~xml
 //pom.xml
-    <properties>
-        <aspectj.version>1.7.4</aspectj.version>
-        <allure.version>{latest-allure-version}</allure.version>
-    </properties>
+<properties>
+    <aspectj.version>1.7.4</aspectj.version>
+    <allure.version>{latest-allure-version}</allure.version>
+</properties>
 
 <dependencies>
     <dependency>
