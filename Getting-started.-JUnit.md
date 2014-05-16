@@ -12,7 +12,7 @@ Then use one of following tools to generate report:
 * Allure Jenkins Plugin
 * Allure TeamCity Plugin
 
-### Maven Example
+### With Maven
 
 Add to your *pom.xml*
 ~~~xml
@@ -64,3 +64,7 @@ then run
 ~~~
 mvn clean test
 ~~~
+
+### Example
+
+See more at https://github.com/allure-framework/allure-junit-example
