@@ -84,7 +84,8 @@ mvn clean test
         <classfileset dir="${build.test-compile}" includes="**/*.class" />
     </testng>
 </target>
-~~~xml
+~~~
 
 ### Example
-see more at https://github.com/allure-framework/allure-testng-example
+* Maven Example Project: https://github.com/allure-framework/allure-testng-example
+* Ant Example Project: https://github.com/allure-framework/allure-ant-testng-example
