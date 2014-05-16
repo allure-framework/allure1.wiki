@@ -2,12 +2,13 @@
 
 Allure report can be generated for any JUnit test. First step you need to get test results:
 
-* Add AllureRunListener to your tests
+* Add AllureRunListener
 * Add AspectJ Weaver javaagent 
 * Run tests
 
-Maven example:
+### Maven
 
+Add to your *pom.xml*
 ~~~xml
 //pom.xml
     <properties>
@@ -51,4 +52,9 @@ Maven example:
         </plugin>
     </plugins>
 </build>
+~~~
+
+then run 
+~~~
+mvn clean test
 ~~~
