@@ -1,5 +1,3 @@
-## Getting started. JUnit
-
 Allure report can be generated for any JUnit test. First step you need to get test results:
 
 * Add AllureRunListener
