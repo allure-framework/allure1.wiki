@@ -6,7 +6,13 @@ Allure report can be generated for any JUnit test. First step you need to get te
 * Add AspectJ Weaver javaagent 
 * Run tests
 
-### Maven
+Then use one of following tools to generate report:
+* Allure Maven Plugin
+* Allure Command Line Interface
+* Allure Jenkins Plugin
+* Allure TeamCity Plugin
+
+### Maven Example
 
 Add to your *pom.xml*
 ~~~xml
