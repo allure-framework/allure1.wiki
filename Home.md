@@ -11,6 +11,8 @@ Welcome to the Allure Framework wiki!
   * RSpec
 * Contributing and Developing
 * FAQ and Troubleshooting
+
+## Allure Idioms
 * Intro
 
 ## Usage
