@@ -1,5 +1,3 @@
-## Getting started. TestNG
-
 Allure report can be generated for any TestNG test. First step you need to get test results:
 
 * Add AllureTestListener
