@@ -1,0 +1,1 @@
+Allure follows [xUnit](http://en.wikipedia.org/wiki/XUnit) testing approach with minor additions.
