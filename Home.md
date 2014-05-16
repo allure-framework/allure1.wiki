@@ -3,7 +3,7 @@ Welcome to the Allure Framework wiki!
 * Getting started
   * [JUnit](https://github.com/allure-framework/allure-core/wiki/Getting-started.-JUnit)
   * [TestNG](https://github.com/allure-framework/allure-core/wiki/Getting-started.-TestNG)
-  * ScalaTest
+  * [ScalaTest](https://github.com/allure-framework/allure-core/wiki/Getting-started.-ScalaTest)
   * PyTest
   * PHPUnit
   * Karma
