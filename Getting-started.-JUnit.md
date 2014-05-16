@@ -7,10 +7,10 @@ Allure report can be generated for any JUnit test. First step you need to get te
 * Run tests
 
 Then use one of following tools to generate report:
-* Allure Maven Plugin
-* Allure Command Line Interface
-* Allure Jenkins Plugin
-* Allure TeamCity Plugin
+* [Allure Maven Plugin](https://github.com/allure-framework/allure-core/wiki/Allure-Maven-Plugin)
+* [Allure Command Line Interface](https://github.com/allure-framework/allure-core/wiki/Allure-Command-Line-Interface)
+* [Allure Jenkins Plugin](https://github.com/allure-framework/allure-core/wiki/Allure-Jenkins-Plugin)
+* [Allure TeamCity Plugin](https://github.com/allure-framework/allure-core/wiki/Allure-TeamCity-Plugin)
 
 ### With Maven
 
