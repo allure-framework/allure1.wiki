@@ -65,8 +65,10 @@ then run
 mvn clean test
 ~~~
 
+See more at https://github.com/allure-framework/allure-testng-example
 ### With Ant
 
+Add to your *build.xml*
 ~~~xml
 <target name="test" depends="test-compile" description="Run the tests">
     <taskdef name="testng" classname="org.testng.TestNGAntTask">
@@ -86,6 +88,9 @@ mvn clean test
 </target>
 ~~~
 
-### Example
-* Maven Example Project: https://github.com/allure-framework/allure-testng-example
-* Ant Example Project: https://github.com/allure-framework/allure-ant-testng-example
+and run 
+~~~
+ant
+~~~
+
+See more at https://github.com/allure-framework/allure-ant-testng-example
