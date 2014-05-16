@@ -2,7 +2,7 @@ Welcome to the Allure Framework wiki!
 
 * Getting started
   * [JUnit](https://github.com/allure-framework/allure-core/wiki/Getting-started.-JUnit)
-  * TestNG
+  * [TestNG](https://github.com/allure-framework/allure-core/wiki/Getting-started.-TestNG)
   * ScalaTest
   * PyTest
   * PHPUnit
