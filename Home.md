@@ -13,7 +13,7 @@ Welcome to the Allure Framework wiki!
 * FAQ and Troubleshooting
 
 ## Allure Idioms
-* Intro
+* [Intro](https://github.com/allure-framework/allure-core/wiki/Intro)
 
 ## Usage
 
