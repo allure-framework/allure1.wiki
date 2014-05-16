@@ -65,6 +65,4 @@ then run
 mvn clean test
 ~~~
 
-### Example
-
 See more at https://github.com/allure-framework/allure-junit-example
