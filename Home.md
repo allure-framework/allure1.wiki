@@ -1,2 +1,1 @@
-Hello!
-Welcome to the allure wiki!
+Welcome to the Allure Framework wiki!
