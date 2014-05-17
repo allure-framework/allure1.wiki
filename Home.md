@@ -4,10 +4,10 @@ Welcome to the Allure Framework wiki!
   * [JUnit](https://github.com/allure-framework/allure-core/wiki/Getting-started.-JUnit)
   * [TestNG](https://github.com/allure-framework/allure-core/wiki/Getting-started.-TestNG)
   * [ScalaTest](https://github.com/allure-framework/allure-core/wiki/Getting-started.-ScalaTest)
-  * [PyTest](Getting started. PyTest)
-  * PHPUnit
-  * Karma
-  * RSpec
+  * [PyTest](https://github.com/allure-framework/allure-core/wiki/Getting-started.-PyTest)
+  * [PHPUnit](https://github.com/allure-framework/allure-core/wiki/Getting-started.-PHPUnit)
+  * [Karma](https://github.com/allure-framework/allure-core/wiki/Getting-started.-Karma)
+  * [RSpec](https://github.com/allure-framework/allure-core/wiki/Getting-started.-RSpec)
 * Contributing and Developing
 * [FAQ and Troubleshooting](https://github.com/allure-framework/allure-core/wiki/FAQ-and-Troubleshooting)
 
