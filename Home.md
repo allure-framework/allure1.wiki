@@ -19,11 +19,7 @@ Welcome to the Allure Framework wiki!
 * [Features & Stories](https://github.com/allure-framework/allure-core/wiki/Features-and-Stories) 
 * [Parameters](https://github.com/allure-framework/allure-core/wiki/Parameters) - any test environment
 
-
-## Usage
-
 ## Tools based on Allure
-
 * [Allure Maven Plugin](https://github.com/allure-framework/allure-core/wiki/Allure-Maven-Plugin)
 * [Allure Command Line Interface](https://github.com/allure-framework/allure-core/wiki/Allure-Command-Line-Interface)
 * [Allure Jenkins Plugin](https://github.com/allure-framework/allure-core/wiki/Allure-Jenkins-Plugin)
