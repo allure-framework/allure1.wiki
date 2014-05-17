@@ -18,6 +18,7 @@ Welcome to the Allure Framework wiki!
 * [Attachments](https://github.com/allure-framework/allure-core/wiki/Attachments) - a file with additional information captured during a test such as log, screenshot, log file, dump, server response and so on
 * [Features & Stories](https://github.com/allure-framework/allure-core/wiki/Features-and-Stories) 
 * [Parameters](https://github.com/allure-framework/allure-core/wiki/Parameters) - any test environment
+* [Allure Report Tools](https://github.com/allure-framework/allure-core/wiki/Allure-Report-Tools)
 * [Glossary](https://github.com/allure-framework/allure-core/wiki/Glossary)
 
 ## Tools based on Allure
