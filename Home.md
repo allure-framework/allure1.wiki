@@ -17,6 +17,7 @@ Welcome to the Allure Framework wiki!
 * [Steps](https://github.com/allure-framework/allure-core/wiki/Steps) - any actions which constitute testing scenario. 
 * [Attachments](https://github.com/allure-framework/allure-core/wiki/Attachments) - a file with additional information captured during a test such as log, screenshot, log file, dump, server response and so on.
 * [Features & Stories](https://github.com/allure-framework/allure-core/wiki/Features-and-Stories) 
+* [Parameters](https://github.com/allure-framework/allure-core/wiki/Parameters)
 
 
 ## Usage
