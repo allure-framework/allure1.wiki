@@ -8,7 +8,7 @@ Welcome to the Allure Framework wiki!
   * [PHPUnit](https://github.com/allure-framework/allure-core/wiki/Getting-started.-PHPUnit)
   * [Karma](https://github.com/allure-framework/allure-core/wiki/Getting-started.-Karma)
   * [RSpec](https://github.com/allure-framework/allure-core/wiki/Getting-started.-RSpec)
-* Contributing and Developing
+* [Contributing and Developing](https://github.com/allure-framework/allure-core/wiki/Contributing-and-Developing)
 * [FAQ and Troubleshooting](https://github.com/allure-framework/allure-core/wiki/FAQ-and-Troubleshooting)
 
 ## Allure Idioms
