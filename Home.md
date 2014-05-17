@@ -11,7 +11,7 @@ Welcome to the Allure Framework wiki!
 * [Contributing and Developing](https://github.com/allure-framework/allure-core/wiki/Contributing-and-Developing)
 * [FAQ and Troubleshooting](https://github.com/allure-framework/allure-core/wiki/FAQ-and-Troubleshooting)
 
-## Allure Idioms
+## Allure Usage and Idioms
 * [Intro](https://github.com/allure-framework/allure-core/wiki/Intro)
 * [Allure Lifecycle](https://github.com/allure-framework/allure-core/wiki/Allure-Lifecycle)
 * [Steps](https://github.com/allure-framework/allure-core/wiki/Steps) - any actions which constitute testing scenario
