@@ -20,9 +20,3 @@ Welcome to the Allure Framework wiki!
 * [Parameters](https://github.com/allure-framework/allure-core/wiki/Parameters) - any test environment
 * [Allure Report Tools](https://github.com/allure-framework/allure-core/wiki/Allure-Report-Tools)
 * [Glossary](https://github.com/allure-framework/allure-core/wiki/Glossary)
-
-## Tools based on Allure
-* [Allure Maven Plugin](https://github.com/allure-framework/allure-core/wiki/Allure-Maven-Plugin)
-* [Allure Command Line Interface](https://github.com/allure-framework/allure-core/wiki/Allure-Command-Line-Interface)
-* [Allure Jenkins Plugin](https://github.com/allure-framework/allure-core/wiki/Allure-Jenkins-Plugin)
-* [Allure TeamCity Plugin](https://github.com/allure-framework/allure-core/wiki/Allure-TeamCity-Plugin)
