@@ -5,11 +5,6 @@ A variation on the test-driven development process wherein the focus of the
 tests is to clearly describe the expected behavior of the system under test (SUT).
 The emphasis is on Tests as Documentation rather than merely using tests for 
 veriﬁ cation. 
-Behavior-driven development can be done using traditional members of the 
-xUnit family. New “members” of the family, however, have been built speciﬁ -
-cally to emphasize the change in focus. They include changes in terminology 788 Glossary
-(e.g., “test” becomes “spec”; “ﬁ xture” becomes “context”) and more explicit 
-framework support for clarity of the speciﬁ cation.
 
 ### feature
 A testable unit of functionality that can be built onto the evolving software system. In eXtreme Programming, a user story corresponds roughly to a feature.
@@ -32,7 +27,7 @@ Context: a set fruits with
 Exercise: remove orange from the fruits set
 Verify: fruits set contents = {apple, pear}
 In this example, the ﬁ xture consists of a single set and is created directly in the 
-test. How we choose to construct the ﬁ xture has very far-reaching ramiﬁ cations 
+test. How we choose to construct the ﬁ xture has very farreaching ramiﬁcations 
 for all aspects of test writing and maintenance.
 
 ### test error 
