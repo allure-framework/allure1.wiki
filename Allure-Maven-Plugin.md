@@ -12,7 +12,7 @@ Allows to generate Allure report using XML input data. To use the plugin simply 
 </reporting>
 ```
 
-**NOTE:** you need to define ${allure.version} property in your *pom.xml*
+**NOTE:** ${allure.version} should be defined in your *pom.xml*
 
 ### Configuration
 Allure maven plugin accepts configurations for **outputDirectory** and **allureResultsDirectory**. You can follow the example below to set the plugin outputDirectory to */path/to/generated/report* and allure results directory to */path/to/XML*:
