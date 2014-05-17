@@ -1,5 +1,19 @@
 Allure follows [xUnit](http://en.wikipedia.org/wiki/XUnit) testing approach with minor additions.
 
+### behavior-driven development 
+A variation on the test-driven development process wherein the focus of the 
+tests is to clearly describe the expected behavior of the system under test (SUT).
+The emphasis is on Tests as Documentation rather than merely using tests for 
+veriﬁ cation. 
+Behavior-driven development can be done using traditional members of the 
+xUnit family. New “members” of the family, however, have been built speciﬁ -
+cally to emphasize the change in focus. They include changes in terminology 788 Glossary
+(e.g., “test” becomes “spec”; “ﬁ xture” becomes “context”) and more explicit 
+framework support for clarity of the speciﬁ cation.
+
+### feature
+A testable unit of functionality that can be built onto the evolving software system. In eXtreme Programming, a user story corresponds roughly to a feature.
+
 ### test
 A procedure, whether manually executed or automated, that can be used to 
 verify that the system under test (SUT) is behaving as expected. Often called a 
@@ -48,3 +62,9 @@ outcomes. Compare with test failure and test error.
 ### test suite 
 A way to name a collection of tests that we want to run together.
 
+### user story (or just story)
+The unit of incremental development in eXtreme Programming. We must INVEST 
+in good user stories—that is, each user story must be Independent, Negotiable, 
+Valuable, Estimatable, Small, and Testable [XP123]. A user story corresponds 
+roughly to a “feature” in non-eXtreme Programming terminology and is typically 
+decomposed into one or more tasks to be carried out by project team members.
