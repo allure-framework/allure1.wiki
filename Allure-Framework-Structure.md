@@ -1,7 +1,7 @@
 Allure consists of several core components including:
-* **[Adapter](#adapter)** - a plugin to some test framework which provide information about testing process in XML format.
-* **[Report generator](#report-generator)** - generates report data from the test results data.
-* **[Report face](#report-face)** - web application which visualizes report data.
+* **Adapter** - a plugin to some test framework which provide information about testing process in XML format.
+* **Report generator** - generates report data from the test results data.
+* **Report face** - web application which visualizes report data.
 The modules above are independent one from another and interact only through the files. This allows to replace any of these modules by your own implementation, use an adapter for your preferred programming language or change resulting report look.
 
 ### Adapter
