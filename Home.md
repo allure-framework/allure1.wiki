@@ -13,6 +13,7 @@ Welcome to the Allure Framework wiki!
 
 ## Allure Usage and Idioms
 * [Intro](https://github.com/allure-framework/allure-core/wiki/Intro)
+* [Allure Framework Structure](https://github.com/allure-framework/allure-core/wiki/Allure-Framework-Structure)
 * [Allure Lifecycle](https://github.com/allure-framework/allure-core/wiki/Allure-Lifecycle)
 * [Steps](https://github.com/allure-framework/allure-core/wiki/Steps) - any actions which constitute testing scenario
 * [Attachments](https://github.com/allure-framework/allure-core/wiki/Attachments) - a file with additional information captured during a test such as log, screenshot, log file, dump, server response and so on
