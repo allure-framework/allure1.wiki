@@ -9,7 +9,7 @@ Welcome to the Allure Framework wiki!
   * Karma
   * RSpec
 * Contributing and Developing
-* FAQ and Troubleshooting
+* [FAQ and Troubleshooting](https://github.com/allure-framework/allure-core/wiki/FAQ-and-Troubleshooting)
 
 ## Allure Idioms
 * [Intro](https://github.com/allure-framework/allure-core/wiki/Intro)
