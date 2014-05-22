@@ -2,6 +2,7 @@
 
 ![Allure Dashboard](https://raw.github.com/allure-framework/allure-core/master/allure-dashboard.png)
 
+* [An example report](http://teamcity.qatools.ru/repository/download/allure_core_master_release/.lastSuccessful/index.html#/home)
 * [Overview with Screenshots](https://github.com/allure-framework/allure-core/wiki/Overview-with-Screenshots)
 * [FAQ and Troubleshooting](https://github.com/allure-framework/allure-core/wiki/FAQ-and-Troubleshooting)
 * [Glossary](https://github.com/allure-framework/allure-core/wiki/Glossary)
