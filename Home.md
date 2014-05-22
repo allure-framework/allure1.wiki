@@ -11,13 +11,13 @@
 Allure follows the two-step model consisting of two independent steps: **gathering information about tests** and **generating report**.
 ### Gathering information about tests
 During this step all information about running tests is saved to XML files of the fixed format. To do this we provide so-called **adapters** - small libraries which are attached to concrete test framework and know how to extract test information to XML. Please select one of supported test frameworks for more information:
-* [JUnit](https://github.com/allure-framework/allure-core/wiki/Getting-started.-JUnit)
-* [Karma](https://github.com/allure-framework/allure-core/wiki/Getting-started.-Karma)
-* [PyTest](https://github.com/allure-framework/allure-core/wiki/Getting-started.-PyTest)
-* [PHPUnit](https://github.com/allure-framework/allure-core/wiki/Getting-started.-PHPUnit)
-* [RSpec](https://github.com/allure-framework/allure-core/wiki/Getting-started.-RSpec)
-* [ScalaTest](https://github.com/allure-framework/allure-core/wiki/Getting-started.-ScalaTest)
-* [TestNG](https://github.com/allure-framework/allure-core/wiki/Getting-started.-TestNG)
+* [JUnit](https://github.com/allure-framework/allure-core/wiki/JUnit)
+* [Karma](https://github.com/allure-framework/karma-allure-reporter)
+* [PyTest](https://github.com/allure-framework/allure-python)
+* [PHPUnit](https://github.com/allure-framework/allure-phpunit)
+* [RSpec](https://github.com/allure-framework/allure-rspec)
+* [ScalaTest](https://github.com/allure-framework/allure-scalatest)
+* [TestNG](https://github.com/allure-framework/allure-core/wiki/TestNG)
 
 ### Generating report
 Having XML files created by adapter you can easily generate Allure report with one of the following tools:
