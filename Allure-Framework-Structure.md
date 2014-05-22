@@ -13,7 +13,8 @@ An adapter can optionally provide the following information:
 * A set of **steps** in test case 
 * A set of **attached files** related to step or test case
 * Test case severity, description and title
-We already have adapters for Java ([jUnit](#junit-adapter), [testNG](#testNG-adapter)), Python ([pyTest](https://github.com/allure-framework/allure-python)), Javascript ([Karma](https://github.com/allure-framework/karma-allure-reporter)), PHP ([PHPUnit](https://github.com/allure-framework/allure-phpunit)) and Ruby([RSpec](https://github.com/allure-framework/allure-rspec)). You may want to write a new adapter for any other testing framework.
+
+We already have adapters for Java ([jUnit](#junit-adapter), [testNG](#testNG-adapter)), Python ([pyTest](https://github.com/allure-framework/allure-python)), Javascript ([Karma](https://github.com/allure-framework/karma-allure-reporter)), PHP ([PHPUnit](https://github.com/allure-framework/allure-phpunit)), Ruby([RSpec](https://github.com/allure-framework/allure-rspec)) and many more. You may want to write a new adapter for any other testing framework.
 
 ### Report generator
 Report generator converts XML file coming from adapter to JSON format which is then used in report face.
