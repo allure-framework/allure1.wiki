@@ -1,4 +1,4 @@
-A flexible, lightweight multi-language framework for writing self-documenting tests, with the ability to store attachments, such as screenshots, logs and so on.
+**Allure Framework** - A flexible, lightweight multi-language framework for writing self-documenting tests, with the ability to store attachments, such as screenshots, logs and so on.
 
 ![Allure Dashboard](https://raw.github.com/allure-framework/allure-core/master/allure-dashboard.png)
 
