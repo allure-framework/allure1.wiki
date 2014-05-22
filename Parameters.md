@@ -1,7 +1,6 @@
 Parameters - any your test environment. Such as JDK version for TestRun, test stand address for TestSuite and WebDriver for TestCase.
 
-### Java
-
+Adding parameters in Java looks like:
 ```java
 public void myTest() {
     ...
