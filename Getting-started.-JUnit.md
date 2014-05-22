@@ -4,16 +4,10 @@ Allure report can be generated for any JUnit test. First step you need to get te
 * Add AspectJ Weaver javaagent 
 * Run tests
 
-Then use one of following tools to generate report:
-* [Allure Maven Plugin](https://github.com/allure-framework/allure-core/wiki/Allure-Maven-Plugin)
-* [Allure Command Line Interface](https://github.com/allure-framework/allure-core/wiki/Allure-Command-Line-Interface)
-* [Allure Jenkins Plugin](https://github.com/allure-framework/allure-core/wiki/Allure-Jenkins-Plugin)
-* [Allure TeamCity Plugin](https://github.com/allure-framework/allure-core/wiki/Allure-TeamCity-Plugin)
+An example project of how to do this with Maven: https://github.com/allure-framework/allure-junit-example
 
-### With Maven
-
-Add to your *pom.xml*
-~~~xml
+Add the following to your *pom.xml*:
+```xml
 //pom.xml
 <properties>
     <aspectj.version>1.7.4</aspectj.version>
@@ -56,11 +50,8 @@ Add to your *pom.xml*
         </plugin>
     </plugins>
 </build>
-~~~
-
-then run 
-~~~
-mvn clean test
-~~~
-
-See more at https://github.com/allure-framework/allure-junit-example
+```
+Then run the build:
+```bash
+$ mvn clean test
+```
