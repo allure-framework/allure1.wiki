@@ -1,6 +1,6 @@
 A flexible, lightweight multi-language framework for writing self-documenting tests, with the ability to store attachments, such as screenshots, logs and so on.
 
-![Allure Dashboard](https://github.com/allure-framework/allure-core/releases/latest)
+![Allure Dashboard](https://raw.github.com/allure-framework/allure-core/master/allure-dashboard.png)
 
 * Getting started
   * [JUnit](https://github.com/allure-framework/allure-core/wiki/Getting-started.-JUnit)
