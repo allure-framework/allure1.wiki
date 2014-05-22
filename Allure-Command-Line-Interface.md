@@ -17,7 +17,7 @@ You can install CLI via [Homebrew](http://brew.sh/):
 $ brew tap allure-framework/allure
 $ brew install allure-cli
 ```
-You have to to manually install Java 1.7+ before brewing Allure. After installation you will have **allure** command available.
+You have to manually install Java 1.7+ before brewing Allure. After installation you will have **allure** command available.
 
 ### Other Linux and Windows
 You can download a Zip archive with the latest distribution of the CLI from Github: https://github.com/allure-framework/allure-cli-zip/releases To run CLI you need to have Java 1.7+ installed. Simply unpack the archive and use either **allure** or **allure.bat** script. 
