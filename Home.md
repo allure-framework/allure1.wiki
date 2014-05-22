@@ -34,6 +34,6 @@ This section tells about advanced Allure features. For example you can group you
 * [Parameters](https://github.com/allure-framework/allure-core/wiki/Parameters)
 
 ## Development
-* [Contributing and Developing](https://github.com/allure-framework/allure-core/wiki/Contributing-and-Developing)
+* [How can I help?](https://github.com/allure-framework/allure-core/wiki/How-can-I-help)
 * [Allure Framework Structure](https://github.com/allure-framework/allure-core/wiki/Allure-Framework-Structure)
 * [Allure Lifecycle](https://github.com/allure-framework/allure-core/wiki/Allure-Lifecycle)
