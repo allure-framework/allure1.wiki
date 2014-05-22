@@ -1,57 +1,13 @@
-Allure report can be generated for any JUnit test. First step you need to get test results:
+Allure report can be generated for any JUnit test. In order to get test results you need:
 
-* Add AllureRunListener
-* Add AspectJ Weaver javaagent 
+* Add AllureRunListener to JUnit
+* Add AspectJ Weaver and respective properties
 * Run tests
 
-An example project of how to do this with Maven: https://github.com/allure-framework/allure-junit-example
+## Maven
 
-Add the following to your *pom.xml*:
-```xml
-//pom.xml
-<properties>
-    <aspectj.version>1.7.4</aspectj.version>
-    <allure.version>{latest-allure-version}</allure.version>
-</properties>
+See example project: https://github.com/allure-framework/allure-junit-example
 
-<dependencies>
-    <dependency>
-        <groupId>ru.yandex.qatools.allure</groupId>
-        <artifactId>allure-junit-adaptor</artifactId>
-        <version>${allure.version}</version>
-    </dependency>
-</dependencies>
+## Ant
 
-<build>
-    <plugins>
-        <plugin>
-            <groupId>org.apache.maven.plugins</groupId>
-            <artifactId>maven-surefire-plugin</artifactId>
-            <version>2.14</version>
-            <configuration>
-                <testFailureIgnore>false</testFailureIgnore>
-                <argLine>
-                    -javaagent:${settings.localRepository}/org/aspectj/aspectjweaver/${aspectj.version}/aspectjweaver-${aspectj.version}.jar
-                </argLine>
-                <properties>
-                    <property>
-                        <name>listener</name>
-                        <value>ru.yandex.qatools.allure.junit.AllureRunListener</value>
-                    </property>
-                </properties>
-            </configuration>
-            <dependencies>
-                <dependency>
-                    <groupId>org.aspectj</groupId>
-                    <artifactId>aspectjweaver</artifactId>
-                    <version>${aspectj.version}</version>
-                </dependency>
-            </dependencies>
-        </plugin>
-    </plugins>
-</build>
-```
-Then run the build:
-```bash
-$ mvn clean test
-```
+Right now using Allure with Ant is not possible because [RunListener](http://junit.sourceforge.net/javadoc/org/junit/runner/notification/RunListener.html) that we provide is only supported in JUnit 4 whereas even the latest version of Ant requires the implementation of JUnit 3 specific interfaces.
