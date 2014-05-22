@@ -8,7 +8,6 @@ to Assertion Methods
 * Aggregate the tests into test suites that can be run as a single operation
 * Run one or more tests to get a report on the results of the test run
 
-This is enough for unit testing. But it isn't for other testing levels such as Integration testing or System testing (end-to-end testing). For example end-to-end tests can be performed several hours, and rather difficult to analyse results of them.
+This is enough for unit testing. But it isn't for other testing levels such as Integration testing or System testing (end-to-end testing). For example end-to-end tests can be last several hours and it's rather difficult to analyze their execution.
 
-TODO
-Allure позволяет провайдить дополнительную информацию о ходе выполнения тестов и ориентирован на то, что отчеты будут смотреть не только разработчики
+Allure can provide supplementary information about test execution and was initially designed to be used not only by test developers but also by project managers and so on.
