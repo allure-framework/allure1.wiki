@@ -4,7 +4,7 @@
 Allure CLI is a Java application so it's available for all platforms.
 ### Debian-based systems
 For Debian-based repositories we provide a PPA so the installation is straightforward:
-```
+```bash
 $ sudo apt-add-repository ppa:yandex-qatools/allure-framework
 $ sudo apt-get update
 $ sudo apt-get install allure-cli
@@ -13,7 +13,7 @@ Supported distributions are: trusty, saucy and precise. After installation you w
 
 ### Mac
 You can install CLI via [Homebrew](http://brew.sh/):
-```
+```bash
 $ brew tap allure-framework/allure
 $ brew install allure-cli
 ```
@@ -24,10 +24,10 @@ You can download a Zip archive with the latest distribution of the CLI from Gith
 
 ## Usage
 To generate report simply run the following command:
-```
+```bash
 $ allure generate path/to/xml/files 
 ```
 By default report is generated to directory named **output**. When done simply open **index.html** page from the output directory. In order to change output directory type:
-```
+```bash
 $ allure generate /path/to/xml/files --outputPath=/path/to/output/directory 
 ```
