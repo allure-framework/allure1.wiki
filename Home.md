@@ -1,6 +1,6 @@
 **Allure Framework** is a flexible, lightweight multi-language framework for writing self-documenting tests, with the ability to store attachments, such as screenshots, logs and so on.
 
-![Allure Dashboard](https://raw.github.com/allure-framework/allure-core/master/allure-dashboard.png)
+[[/img/allure-dashboard.png]]
 
 * [An example report](http://teamcity.qatools.ru/repository/download/allure_core_master_release/.lastSuccessful/index.html#/home)
 * [Overview with Screenshots](https://github.com/allure-framework/allure-core/wiki/Overview-with-Screenshots)
