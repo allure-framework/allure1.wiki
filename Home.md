@@ -36,4 +36,4 @@ This section tells about advanced Allure features. For example you can group you
 ## Development
 * [How can I help?](How-can-I-help)
 * [Allure Framework Structure](Allure-Framework-Structure)
-* [Allure Lifecycle](Allure-Lifecycle)
+* [Creating Allure Adapter](Creating-Allure-Adapter)
