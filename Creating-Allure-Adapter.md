@@ -9,10 +9,10 @@ With existing diversity of mainstream programming languages and test frameworks 
 Right now this approach is used with Java-based test frameworks. We already provide events API in [allure-java-commons](https://github.com/allure-framework/allure-core/tree/master/allure-java-commons) module and simply use it in such adapters as [JUnit](https://github.com/allure-framework/allure-core/tree/master/allure-junit-adaptor) and [TestNG](https://github.com/allure-framework/allure-core/tree/master/allure-junit-adaptor) adapters. This is why adapter modules only contain framework-specific code.
 
 ### Output files conventions
-* Every XML file should be named like the following: **<UUID>-testsuite.xml**, where **<UUID>** is a [universally unique identifier](http://en.wikipedia.org/wiki/Uuid).
+* Every XML file should be named like the following: **{UUID}-testsuite.xml**, where **{UUID}** is a [universally unique identifier](http://en.wikipedia.org/wiki/Uuid).
 * Every XML files should be valid when checked with [Allure schema](https://github.com/allure-framework/allure-core/blob/master/allure-model/src/main/resources/allure.xsd).
 * Allure adapter output result should store not only XML files with information about tests but also copies of all attached files.
-* Every attachment file should be like the following: **<HASH-SUM>-attachment.<EXT>**, where **<HASH-SUM>** is file contents cryptographic hash sum (e.g. [MD5](http://en.wikipedia.org/wiki/MD5), [SHA1](http://en.wikipedia.org/wiki/SHA1), [Whirlpool](http://en.wikipedia.org/wiki/Whirlpool_%28cryptography%29) and so on), **<EXT>** - file extension corresponding to the [MIME type](http://en.wikipedia.org/wiki/MIME) in XML file. We require cryptographic hash sums in order to avoid storing files with duplicate content. 
+* Every attachment file should be like the following: **{HASH-SUM}-attachment.{EXT}**, where **{HASH-SUM}** is file contents cryptographic hash sum (e.g. [MD5](http://en.wikipedia.org/wiki/MD5), [SHA1](http://en.wikipedia.org/wiki/SHA1), [Whirlpool](http://en.wikipedia.org/wiki/Whirlpool_%28cryptography%29) and so on), **{EXT}** - file extension corresponding to the [MIME type](http://en.wikipedia.org/wiki/MIME) in XML file. We require cryptographic hash sums in order to avoid storing files with duplicate content. 
 
 ## Allure Events
 The implementation of Allure events for Java is located in https://github.com/allure-framework/allure-core/tree/master/allure-java-commons/src/main/java/ru/yandex/qatools/allure/events.
