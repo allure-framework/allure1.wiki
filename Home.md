@@ -7,7 +7,7 @@
 * [FAQ and Troubleshooting](https://github.com/allure-framework/allure-core/wiki/FAQ-and-Troubleshooting)
 * [Glossary](https://github.com/allure-framework/allure-core/wiki/Glossary)
 
-## Usage
+## Getting started
 Allure follows the two-step model consisting of two independent steps: **gathering information about tests** and **generating report**.
 ### Gathering information about tests
 During this step all information about running tests is saved to XML files of the fixed format. To do this we provide so-called **adapters** - small libraries which are attached to concrete test framework and know how to extract test information to XML. Please select one of supported test frameworks for more information:
