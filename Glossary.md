@@ -16,15 +16,13 @@ Any data coming from outside allowing to clearly describe test execution environ
 A procedure, whether manually executed or automated, that can be used to verify that the system under test (SUT) is behaving as expected. Often called a test case.
 
 ### Test case 
-Usually a synonym for “test.” In xUnit, it may also refer to a Testcase Class,
-which is actually a Test Suite Factory as well as a place to put a set of related 
-Test Methods.
+Usually a synonym for “test.” In xUnit, it may also refer to a testcase class, which is actually a test suite factory as well as a place to put a set of related test methods.
 
 ### Test context (fixture)
-Everything a system under test (SUT) needs to have in place so that we can exercise the SUT for the purpose of verifying its behavior. For this reason, RSpec calls the test ﬁxture (as used in xUnit) a “context.” 
+Everything a system under test needs to have in place so that we can exercise the SUT for the purpose of verifying its behavior.
 
 ### Test error 
-When a test is run, an error that keeps the test from running to completion. The error may be explicitly raised or thrown by the system under test (SUT) or by the test itself, or it may be thrown by the runtime system (e.g., operating system, virtual machine). In general, it is much easier to debug a test error than a test failure because the cause of the problem tends to be much more local to where the test error occurs. Compare with test failure and test success.
+When a test is run, an error that keeps the test from running to completion. The error may be explicitly risen or thrown by the system under test (SUT) or by the test itself, or it may be thrown by the runtime system (e.g., operating system, virtual machine). In general, it is much easier to debug a test error than a test failure because the cause of the problem tends to be much more local to where the test error occurs. Compare with test failure and test success.
 
 ### Test failure 
 When a test is run and the actual outcome does not match the expected outcome. Compare with test error and test success.
@@ -35,7 +33,7 @@ A test or test suite can be run many times, each time yielding a different test 
 ### Test run 
 A test or test suite can be run many times, each time yielding a different test result. Some commercial test automation tools record the results of each test run for prosperity.
 
-### Test step (or simply step)
+### Test step
 An atomic test logic execution unit. Each test case can consist of one or more steps. Steps allows to divide complex test cases to smaller pieces of logic. This can dramatically simplify analysis of test results because we can determine which part of test case caused the overall test case failure.
 
 ### Test success 
@@ -43,6 +41,15 @@ A situation in which a test is run and all actual outcomes match the expected ou
 
 ### Test suite 
 A way to name a collection of tests that we want to run together.
+
+### Step
+See **Test step**.
+
+### Story
+See **User story**.
+
+### System under test (SUT)
+Whatever thing we are testing defined from the perspective of the test, e.g. method, class, object or the entire application.
 
 ### User story (or simply story)
 The unit of incremental development in eXtreme Programming. A user story corresponds roughly to a “feature” in non-eXtreme Programming terminology and is typically decomposed into one or more tasks to be carried out by project team members.
