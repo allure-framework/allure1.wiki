@@ -15,7 +15,7 @@ Right now this approach is used with Java-based test frameworks. We already prov
 * Every attachment file should be like the following: **{HASH-SUM}-attachment.{EXT}**, where **{HASH-SUM}** is file contents cryptographic hash sum (e.g. [MD5](http://en.wikipedia.org/wiki/MD5), [SHA1](http://en.wikipedia.org/wiki/SHA1), [Whirlpool](http://en.wikipedia.org/wiki/Whirlpool_%28cryptography%29) and so on), **{EXT}** - file extension corresponding to the [MIME type](http://en.wikipedia.org/wiki/MIME) in XML file. We require cryptographic hash sums in order to avoid storing files with duplicate content. 
 
 ## Allure Events
-The implementation of Allure events for Java is located in [allure.xsd](https://github.com/allure-framework/allure-core/tree/master/allure-java-commons/src/main/java/ru/yandex/qatools/allure/events).
+The implementation of Allure events for Java is located in [events directory](https://github.com/allure-framework/allure-core/tree/master/allure-java-commons/src/main/java/ru/yandex/qatools/allure/events).
 
 ### AddParameterEvent
 Notifies about parameter passed to test (name and value).
