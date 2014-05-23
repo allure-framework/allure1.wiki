@@ -1,23 +1,39 @@
-Allure consists of several core components including:
-* **Adapter** - a plugin to some test framework which provide information about testing process in XML format.
-* **Report generator** - generates report data from the test results data.
-* **Report face** - web application which visualizes report data.
-The modules above are independent one from another and interact only through the files. This allows to replace any of these modules by your own implementation, use an adapter for your preferred programming language or change resulting report look.
+This page describes internal structure of Allure Framework and is mainly created for developers and contributors. 
 
-### Adapter
-An adapter should be written for each concrete testing framework and must capture information about test cases and their results. Adapter saves results to an XML file, which is then read by universal generator in order to create report data. Every adapter should be very simple to use in testing framework and should collect as much information as possible. Minimum requirements to the collected data are:
-* **Test suite** start and finish time
-* **Test case** start, finish times and result (PASSED, SKIPPED, FAILED)
-* For failed **test cases** we also need error message and stack trace
-An adapter can optionally provide the following information:
-* A set of **steps** in test case 
-* A set of **attached files** related to step or test case
-* Test case severity, description and title
+## Allure Modules
+Allure Framework source code is organized as a standard [Maven](http://maven.apache.org/) multi-module project. Each module is briefly described below.
+### Allure-cli
+Stores source code of Allure command line tool (Allure CLI). This tool is internally using [Airline](https://github.com/airlift/airline) library for parsing command line arguments and [AllureReportGenerator](https://github.com/allure-framework/allure-core/blob/master/allure-report-data/src/main/java/ru/yandex/qatools/allure/data/AllureReportGenerator.java) class to generate report.
 
-We already have adapters for Java ([jUnit](#junit-adapter), [testNG](#testNG-adapter)), Python ([pyTest](https://github.com/allure-framework/allure-python)), Javascript ([Karma](https://github.com/allure-framework/karma-allure-reporter)), PHP ([PHPUnit](https://github.com/allure-framework/allure-phpunit)), Ruby([RSpec](https://github.com/allure-framework/allure-rspec)) and many more. You may want to write a new adapter for any other testing framework.
+### Allure-e2e
+Stores Allure end-to-end tests. The entire report generation lifecycle is tested:
+* Fixed input XML files are copied from [allure-results](https://github.com/allure-framework/allure-core/tree/master/allure-model/src/test/resources/allure-results) directory of **allure-model** module.
+* Report data in JSON format is generated with the logic from **AllureReportGenerator**.
+* Web-server with report face is started and a set of [Selenium WebDriver](http://docs.seleniumhq.org/projects/webdriver/) tests are run.
 
-### Report generator
-Report generator converts XML file coming from adapter to JSON format which is then used in report face.
+### Allure-java-annotations
+Stores annotations (@Attachment, @Step and so on) to be used in Java-based frameworks such as JUnit and TestNG.
 
-### Report face
-Allure report face is a single HTML-page application which visualizes JSON data outputted by report generator.
+### Allure-java-aspects
+Stores the implementation of [AspectJ](http://eclipse.org/aspectj/) aspects. We use aspects for such features as [Steps](Steps) and [Attachments](Attachments) because respective annotations can be present on any method in test code.
+ 
+### Allure-java-commons
+Contains core Allure classes such as event definitions, lifecycle entry point, exceptions.
+
+### Allure-junit-adaptor
+Contains Allure adapter for JUnit test framework. See respective [page](JUnit) for details.
+
+### Allure-maven-plugin
+Contains Allure Maven plugin implementation. See the following [page](Allure-Maven-Plugin) for details.
+
+### Allure-model
+Stores utility classes and main [XSD](https://github.com/allure-framework/allure-core/blob/master/allure-model/src/main/resources/allure.xsd) file which is used while generating XML results and when validating such XML coming from outside.
+ 
+### Allure-report-data
+Contains the implementation of Java Allure report XML files generator. This generator is then used in [Allure CLI](Allure-Command-Line-Interface), [Allure Jenkins Plugin](https://wiki.jenkins-ci.org/display/JENKINS/Allure+Plugin) ,[Allure Maven Plugin](Allure-Maven-Plugin) and [Allure TeamCity Plugin](Allure-TeamCity-Plugin).
+
+### Allure-report-face
+Stores [AngularJs](https://angularjs.org/)-based report user interface.
+
+### Allure-testng-adaptor
+Contains Allure adapter for TestNG test framework. See respective [page](TestNG) for details.

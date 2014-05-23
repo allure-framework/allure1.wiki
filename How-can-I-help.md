@@ -14,7 +14,7 @@ When editing the code please configure your preferred IDE to use UTF-8 for all f
 $ mvn clean install
 ```
 #### Create an adapter
-If you're using Allure with your preferred testing framework which have no official adapter we'll be glad to review and officially publish your adapter code. Writing an adapter is as easy as outputting test properties to a particular XML format. We check XML with an XSD file so you can do the same in your language in order to check whether it's correct. See details below.
+If you're using Allure with your preferred testing framework which have no official adapter we'll be glad to review and officially publish your adapter code. Writing an adapter is as easy as outputting test properties to a particular XML format. We check XML with an XSD file so you can do the same in your language in order to check whether it's correct. Please refer to development documentation.
 #### Contribute to project documentation
 What about writing documentation in your native language? Feel free to send us pull-requests with README.*<language>*.md translations.
 #### Post you review
