@@ -7,7 +7,7 @@ See https://github.com/allure-framework/allure-teamcity-plugin for detailed inst
 ## Configuration
 
 All you need to do in order to enable the plugin - add Allure build feature to your build and specify **"Input files directory"** property like shown below:
-![teamcity-plugin-settings](/img/teamcity-plugin-settings.png)
+[[/img/teamcity-plugin-settings.png]]
 
 When the build is done you will get Allure Report as part of build artifacts - simply open **index.html**:
-![teamcity-plugin-settings](/img/teamcity-plugin-artifact.png)
+[[/img/teamcity-plugin-artifact.png]]
