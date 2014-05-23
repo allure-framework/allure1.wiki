@@ -51,5 +51,5 @@ See **User story**.
 ### System under test (SUT)
 Whatever thing we are testing defined from the perspective of the test, e.g. method, class, object or the entire application.
 
-### User story (or simply story)
+### User story
 The unit of incremental development in eXtreme Programming. A user story corresponds roughly to a “feature” in non-eXtreme Programming terminology and is typically decomposed into one or more tasks to be carried out by project team members.
