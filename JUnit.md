@@ -1,4 +1,4 @@
-Allure report can be generated for any JUnit test. In order to get test results you need:
+Allure report can be generated for any JUnit 4 test. **Warning: Allure only supports JUnit 4 or higher. You will get nothing with JUnit 3.** In order to get test results you need:
 
 * Add AllureRunListener to JUnit
 * Add AspectJ Weaver and respective properties
