@@ -6,7 +6,6 @@
 * [Overview with Screenshots](Overview-with-Screenshots)
 * [FAQ and Troubleshooting](FAQ-and-Troubleshooting)
 * [Glossary](Glossary)
-* [Latest questions on StackOverflow](https://stackoverflow.com/questions/tagged/allure)
 
 ## Getting started
 Allure follows the two-step model consisting of two independent steps: **gathering information about tests** and **generating report**.
