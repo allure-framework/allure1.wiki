@@ -6,7 +6,7 @@ Shows numbers of failed, broken, cancelled and skipped tests for each test suite
  
 ## Defects
 [[/img/defects.png]]
-Shows test execution results grouped by error message. Failed  tests (with wrong assertions) tests are shown in **"Product Defects"** section whereas failed tests (with wrong assertions) belong to **"Test Defects"**.
+Shows test execution results grouped by error message. Failed  tests (with wrong assertions) are shown in **"Product Defects"** section whereas erroneous tests (with errors in the test code) belong to **"Test Defects"**.
 
 ## Behaviors (features and stories)
 [[/img/features-stories.png]]
