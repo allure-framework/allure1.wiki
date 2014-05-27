@@ -4,3 +4,23 @@ That means that report data failed to load. Possible solutions:
  * If you get 404 error from remote server then check logs in order to verify that report was build successfully
  * If you still experience problems please [email](mailto:allure@yandex-team.ru) us **Debug** section contents and we'll help you to resolve the problem
  * If your test framework is JUnit - check that you're using version 4. Allure is incompatible with version 3 of JUnit and that's why no data is gathered from tests.
+
+## "Error getting reports from the plugin..." during Maven build
+When running Maven build with Allure Maven Plugin you can see the following error:
+```
+[INFO] Error getting reports from the plugin 'ru.yandex.qatools.allure:allure-maven-plugin:1.3.7':
+Unable to load the mojo 'ru.yandex.qatools.allure:allure-maven-plugin:1.3.7:report' in the plugin 'ru.yandex.qatools.allure:allure-maven-plugin'. A required class is missing: Lorg/apache/maven/plugin/BuildPluginManager; org.apache.maven.plugin.BuildPluginManager
+```
+**Solution:** you need to use Maven version 3.
+
+## Unsupported major.minor version 51.0
+This error can happen when trying to use any Allure code including examples:
+```
+[ERROR] Failed to execute goal org.apache.maven.plugins:maven-surefire-plugin:2.16:test (default-test) on project allure-testng-example: Execution default-test of goal org.apache.maven.plugins:maven surefire-plugin:2.16:test failed: There was an error in the forked process
+[ERROR] java.lang.UnsupportedClassVersionError: ru/yandex/qatools/allure/testng/AllureTestListener : Unsupported major.minor version 51.0
+[ERROR] at java.lang.ClassLoader.defineClass1(Native Method)
+[ERROR] at java.lang.ClassLoader.defineClassCond(ClassLoader.java:637)
+[ERROR] at java.lang.ClassLoader.defineClass(ClassLoader.java:621)
+[ERROR] at java.security.SecureClassLoader.defineClass(SecureClassLoader.java:141)
+```
+**Solution:** you need to use Java 1.7+.
