@@ -25,3 +25,16 @@ This error can happen when trying to use any Allure code including examples:
 [ERROR] at java.security.SecureClassLoader.defineClass(SecureClassLoader.java:141)
 ```
 **Solution:** you need to use Java 1.7+.
+
+## java.lang.NoClassDefFoundError: org/apache/commons/io/Charsets
+This error happens when you're using Apache Commons IO library in your project and your version is below 2.4.
+```
+java.lang.NoClassDefFoundError: org/apache/commons/io/Charsets
+at ru.yandex.qatools.allure.utils.AllureResultsUtils.writeAttachment(AllureResultsUtils.java:95)
+at ru.yandex.qatools.allure.utils.AllureResultsUtils.writeAttachment(AllureResultsUtils.java:86)
+at ru.yandex.qatools.allure.events.MakeAttachEvent.process(MakeAttachEvent.java:25)
+at ru.yandex.qatools.allure.events.MakeAttachEvent.process(MakeAttachEvent.java:13)
+at ru.yandex.qatools.allure.Allure.fire(Allure.java:54)
+at ru.yandex.qatools.allure.aspects.AllureAttachAspects.attach(AllureAttachAspects.java:35)
+```
+**Solution:** check that Apache Commons IO 2.4+ is used everywhere in your project.
