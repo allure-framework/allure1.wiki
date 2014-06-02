@@ -30,8 +30,8 @@ $ allure generate path/to/xml/files # CLI 1.3.x only
 By default report is generated to directory named **output**. When done simply open **index.html** page from the output directory. In order to change output directory type:
 ```bash
 $ allure generate /path/to/xml/files --outputPath=/path/to/output/directory # CLI 1.3.x only
-```bash
-When using command line tool version 1.4+ you should omit **generate** keyword:
 ```
+When using command line tool version 1.4+ you should omit **generate** keyword:
+```bash
 $ allure /path/to/xml/files --outputPath=/path/to/output/directory # CLI 1.4+
 ```
