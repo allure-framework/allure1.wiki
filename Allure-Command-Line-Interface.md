@@ -31,3 +31,7 @@ By default report is generated to directory named **output**. When done simply o
 ```bash
 $ allure generate /path/to/xml/files --outputPath=/path/to/output/directory 
 ```
+When using command line tool version 1.4+ you should omit **generate** keyword:
+```
+$ allure /path/to/xml/files --outputPath=/path/to/output/directory # CLI 1.4+ only
+```
