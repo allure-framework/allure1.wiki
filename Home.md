@@ -37,3 +37,4 @@ This section tells about advanced Allure features. For example you can group you
 * [How can I help?](How-can-I-help)
 * [Allure Framework Structure](Allure-Framework-Structure)
 * [Creating Allure Adapter](Creating-Allure-Adapter)
+* [Allure Report Builder](https://github.com/allure-framework/allure-report-builder)
