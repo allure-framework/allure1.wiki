@@ -25,13 +25,13 @@ You can download a Zip archive with the latest distribution of the CLI from Gith
 ## Usage
 To generate report simply run the following command:
 ```bash
-$ allure generate path/to/xml/files 
+$ allure generate path/to/xml/files # CLI 1.3.x only
 ```
 By default report is generated to directory named **output**. When done simply open **index.html** page from the output directory. In order to change output directory type:
 ```bash
-$ allure generate /path/to/xml/files --outputPath=/path/to/output/directory 
+$ allure generate /path/to/xml/files --outputPath=/path/to/output/directory # CLI 1.3.x only
 ```
 When using command line tool version 1.4+ you should omit **generate** keyword:
 ```
-$ allure /path/to/xml/files --outputPath=/path/to/output/directory # CLI 1.4+ only
+$ allure /path/to/xml/files --outputPath=/path/to/output/directory # CLI 1.4+
 ```
