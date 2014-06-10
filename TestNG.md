@@ -34,7 +34,7 @@ You need to add the following to your **pom.xml**:
                 <argLine>
                     -javaagent:${settings.localRepository}/org/aspectj/aspectjweaver/${aspectj.version}/aspectjweaver-${aspectj.version}.jar
                 </argLine>
-                // only for 1.3.* TestNG adapters. Since 1.4.0.RC4 listener adds via ServiceLoader
+                <!--only for 1.3.* TestNG adapters. Since 1.4.0.RC4 listener adds via ServiceLoader-->
                 <properties>
                     <property>
                         <name>listener</name>
