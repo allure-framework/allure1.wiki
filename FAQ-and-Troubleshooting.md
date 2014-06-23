@@ -1,7 +1,7 @@
 ## Escaping troubles: ```&lt;``` and ```&gt;``` in report but should be ```<``` and ```>``` 
 In report some titles and names has some troubles with escaping.
  
-**Solution:** Probably you use bad JAXB implementation. Check that ```com.sun.xml.bind:jaxb-impl``` version 2.2.1 or above is used everywhere in your project.
+**Solution:** Probably you use bad JAXB implementation. Check that ```com.sun.xml.bind:jaxb-impl``` version 2.2.2 or above is used everywhere in your project.
 
 ## I see nothing when opening report page in my browser
 That means that report data failed to load.
