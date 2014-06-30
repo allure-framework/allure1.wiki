@@ -1,5 +1,5 @@
 ## Escaping troubles: seeing ```&lt;``` and ```&gt;``` in report but should be ```<``` and ```>``` 
-In report some titles and names has some troubles with escaping.
+Titles and names containing these characters are incorrectly escaped.
  
 **Solution:** You're probably using outdated JAXB implementation. Check that ```com.sun.xml.bind:jaxb-impl``` version 2.2.2 or above is used everywhere in your project.
 
