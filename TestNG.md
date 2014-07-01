@@ -128,7 +128,7 @@ Also you should specify Allure and Aspectj versions in **gradle.properties**:
 aspectjVersion=1.8.0
 allureVersion=1.4.0.RC4
 ```
-Also to output Allure results to **build** directory (default is **target/allure-results**) you need to place **allure.properties** file to **src/test/resources/**:
+Finally to output Allure results to **build** directory (default is **target/allure-results**) you need to place **allure.properties** file to **src/test/resources/**:
 ```
 allure.results.directory=build/allure-results
 ```
