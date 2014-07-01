@@ -98,3 +98,37 @@ Don't forget to specify **build.test-compile** and **build.compile** properties 
 ```bash
 $ ant
 ```
+
+## Gradle
+
+See an example project: https://github.com/allure-framework/allure-ant-gradle-example
+
+You need to add the following to **build.gradle**:
+```groovy
+configurations {
+    agent
+}
+
+dependencies {
+    agent "org.aspectj:aspectjweaver:${aspectjVersion}"
+    testCompile "ru.yandex.qatools.allure:allure-testng-adaptor:${allureVersion}"
+}
+
+
+test.doFirst {
+    jvmArgs "-javaagent:${configurations.agent.singleFile}"
+}
+
+test {
+    useTestNG()
+}
+```
+Also you should specify Allure and Aspectj versions in **gradle.properties**:
+```
+aspectjVersion=1.8.0
+allureVersion=1.4.0.RC4
+```
+Also to output Allure results to **build** directory (default is **target/allure-results**) you need to place **allure.properties** file to **src/test/resources/**:
+```
+allure.results.directory=build/allure-results
+```
