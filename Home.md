@@ -15,6 +15,7 @@ During this step all information about running tests is saved to XML files of th
 * [Codeception](https://github.com/allure-framework/allure-codeception)
 * [JUnit 4](JUnit)
 * [Karma](https://github.com/allure-framework/karma-allure-reporter)
+* [NUnit](https://github.com/allure-framework/allure-nunit)
 * [PyTest](https://github.com/allure-framework/allure-python)
 * [PHPUnit](https://github.com/allure-framework/allure-phpunit)
 * [RSpec](https://github.com/allure-framework/allure-rspec)
