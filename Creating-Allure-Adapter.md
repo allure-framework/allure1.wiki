@@ -4,7 +4,7 @@ This page describes internal details of Allure adapters developments process and
 
 ### Two layer approach
 With existing diversity of mainstream programming languages and test frameworks it's very important to follow the same approach when implementing Allure adapters. That's why we're sure that any implementation of Allure adapter for any test framework and any programming language should consist of two main layers:
-* **Language API**. Should contain the implementation of core Allure events and the logic of saving information about risen events to XML. See below for events list. Language API should be implemented once for every programming language.
+* **Language API**. Should contain an implementation of core Allure events and logic which saves information about test events to XML (see events list below). Language API should be implemented once for every programming language.
 * **Test framework API**. Should contain logic which handles events of concrete test framework and maps them to generic Allure events.
 Right now this approach is used with Java-based test frameworks. We already provide events API in [allure-java-commons](https://github.com/allure-framework/allure-core/tree/master/allure-java-commons) module and simply use it in such adapters as [JUnit](https://github.com/allure-framework/allure-core/tree/master/allure-junit-adaptor) and [TestNG](https://github.com/allure-framework/allure-core/tree/master/allure-junit-adaptor) adapters. This is why adapter modules only contain framework-specific code.
 
