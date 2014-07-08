@@ -16,7 +16,7 @@ Now you should use `@Attachment` annotation instead of `@Attach`. Then change th
 Before: 
 ```java
     @Attach(name = "Page Screenshot", type = AttachmentType.PNG)
-    public File makeScreenshot() {
+    public byte[] makeScreenshot() {
         return ((TakesScreenshot) driver).getScreenshotAs(OutputType.FILE);
     }
 ```
