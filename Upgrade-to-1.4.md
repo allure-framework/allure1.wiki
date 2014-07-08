@@ -2,7 +2,7 @@ In the new version we made a lot of changes and realized some your feature reque
 
 ### Cases with @Ignore now have status `PENDING`
 
-We split `skipped` tests for two groups - not implemented and cancelled. 
+For your convenience we split `skipped` tests for two groups - not implemented and cancelled. 
 
 ### Change `allure.properties` filename 
 
