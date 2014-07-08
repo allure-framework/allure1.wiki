@@ -1,3 +1,8 @@
+## XML files are successfully created during test run but no HTML report is then generated
+This is mainly caused by incompatible versions of Allure adapter and report generator tool (CLI, Maven plugin, etc.). Versions 1.3.x and 1.4.x of Allure are using incompatible XML formats.
+
+**Solution:** check that Allure adapter versions equals to Allure report generator version. E.g. if you're using command line tool 1.3.9 then your Allure adapter version should also be 1.3.x. We guarantee full compatibility of minor versions (1.3.1 is compatible to 1.3.9, but 1.4.0 is not compatible to 1.3.9).
+
 ## Escaping troubles: seeing ```&lt;``` and ```&gt;``` in report but should be ```<``` and ```>``` 
 Titles and names containing these characters are incorrectly escaped.
  
