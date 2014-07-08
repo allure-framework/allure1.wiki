@@ -1,0 +1,1 @@
+In the new version we made a lot of changes and realized some your feature requests. By the way we have changed some APIs and you need to update some of your code while upgrading to new allure version
