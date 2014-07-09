@@ -30,3 +30,7 @@ After:
 ```
 
 Argument `type` now is optional, you can omit it, in that case we can detect attachment type by ourselves
+
+## Allure CLI modifications
+* Removed **generate** command
+* Fixed issue with not copied report face when running on Windows
