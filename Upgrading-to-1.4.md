@@ -1,3 +1,5 @@
+## API changes
+
 To support new features of Allure 1.4.0 we changed some APIs. The following sections describe what exactly was changed.
 
 ### Canceled and pending tests
@@ -36,6 +38,24 @@ After:
 
 Attachment type became optional and should contain MIME type instead of **AttachmentType** constants. If you omit it Allure tries to detect MIME type using [file signature](http://en.wikipedia.org/wiki/List_of_file_signatures). We recommend to explicitly specify MIME type only for plain text files which need non-"text/plain" MIME type (e.g. **application/json**).
 
+### Incompatible XML format
+In 1.4.0 we changed XML schema definition and thus XML generated with 1.4.0 adapter is incompatible with Allure CLI 1.3.x.
+
 ### Allure CLI modifications
 * No need to write **generate**, simply: ```$ allure path/to/xml```
 * Fixed issue with not copied report face when running on Windows (Allure CLI 1.3.9 was not usable in Windows)
+* CLI now ignores invalid XML files
+
+## Other Improvements
+
+### Report Face
+* Shows report generation time
+* Shows full size of attachments and individual sizes
+* New report tab - **Overview** showing top defects and test statistics
+* Defects are now grouped by title
+
+### TestNG
+Added SPI support to Allure adapter - no need to explicitly specify class name in TestNG configuration.
+
+### JUnit
+Added steps support for **@Test(timeout=100)** annotation.
