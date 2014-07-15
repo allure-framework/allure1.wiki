@@ -11,7 +11,7 @@ In order to build Allure you need:
 * [PhantomJS](http://phantomjs.org/) 1.9 or above to run browser tests
 
 When editing the code please configure your preferred IDE to use UTF-8 for all files and 4 spaces indentation. To build project you need to run:
-```
+```bash
 $ mvn clean install
 ```
 #### Create an adapter
