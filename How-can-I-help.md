@@ -7,7 +7,7 @@ You could contribute in several different ways:
 #### Contribute to Allure Framework
 In order to build Allure you need:
 * [JDK](http://java.sun.com/) 1.7 or above (tested with Oracle JDK on different platforms) to compile, target runtime version is still 1.5 or above
-* [Maven](http://maven.apache.org/) 3.0 or above to build
+* [Maven](http://maven.apache.org/) 3.0.4 or above to build
 * [PhantomJS](http://phantomjs.org/) 1.9 or above to run unit tests
 When editing the code please configure your preferred IDE to use UTF-8 for all files and 4 spaces indentation. To build project you need to run:
 ```
