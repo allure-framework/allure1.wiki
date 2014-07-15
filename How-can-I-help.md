@@ -17,6 +17,6 @@ $ mvn clean install
 #### Create an adapter
 If you're using Allure with your preferred testing framework which have no official adapter we'll be glad to review and officially publish your adapter code. Writing an adapter is as easy as outputting test properties to a particular XML format. We check XML with an XSD file so you can do the same in your language in order to check whether it's correct. Read [creating Allure adapter](Creating-Allure-Adapter) first.
 #### Contribute to project documentation
-What about writing documentation in your native language? Feel free to send us pull-requests with README.*<language>*.md translations.
+What about writing documentation? If you find our documentation poor feel free to send us pull requests.
 #### Post you review
 We would like to make Allure a well known and widely used product. It would be great if you contribute by publishing an article with your opinion about Allure. Please email us a link to your article so we could consider it.
