@@ -1,3 +1,8 @@
+## XML files created but no steps \ attachments \ parameters are present (mainly Java issue)
+You didn't specify -javaagent JVM argument which is mandatory when working with steps, attachments and parameters because we're using AspectJ to process them.
+
+**Solution:**: Make sure the JVM is being launched with **-javaagent path/to/aspectj-weaver.jar**. See [example](https://github.com/allure-examples/allure-junit-example/blob/master/pom.xml) on how this is done with Maven.
+
 ## XML files are successfully created during test run but no HTML report is then generated
 This is mainly caused by incompatible versions of Allure adapter and report generator tool (CLI, Maven plugin, etc.). Versions 1.3.x and 1.4.x of Allure are using incompatible XML formats.
 
