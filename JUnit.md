@@ -56,6 +56,7 @@ Then run the build as usually:
 ```bash
 $ mvn clean test
 ```
+Depending on project layout you can consider adding Allure dependency to test scope only.
 
 ## Ant
 
