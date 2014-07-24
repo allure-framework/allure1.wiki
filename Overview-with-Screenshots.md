@@ -1,6 +1,10 @@
 This page briefly describes core Allure features with screenshots.
 
 ## Test Results Dashboard
+[[/img/overview.png]]
+Shows overall test run statistics and the list of top product defects.
+
+## Test Results Dashboard
 [[/img/test-summary.png]]
 Shows numbers of failed, broken, cancelled and skipped tests for each test suite. Allows to view execution results and stacktraces for each individual test case.
  
