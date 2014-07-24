@@ -1,6 +1,6 @@
 This page briefly describes core Allure features with screenshots.
 
-## Test Results Dashboard
+## Overview
 [[/img/overview.png]]
 Shows overall test run statistics and the list of top product defects.
 
