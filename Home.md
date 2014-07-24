@@ -7,6 +7,7 @@
 * [FAQ and Troubleshooting](FAQ-and-Troubleshooting)
 * [Glossary](Glossary)
 * [Latest StackOverflow Questions](http://stackoverflow.com/questions/tagged/allure)
+* [Upgrading to 1.4](Upgrading-to-1.4)
 
 ## Getting started
 Allure follows the two-step model consisting of two independent steps: **gathering information about tests** and **generating report**.
