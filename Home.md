@@ -2,7 +2,7 @@
 
 [[/img/allure-dashboard.png]]
 
-* [An example report](http://teamcity.qatools.ru/repository/download/allure_core_master_release/.lastSuccessful/index.html#/home)
+* [An example report](http://teamcity.qatools.ru/repository/download/allure_core_master_release/lastSuccessful/index.html?guest=1#/home)
 * [Overview with Screenshots](Overview-with-Screenshots)
 * [FAQ and Troubleshooting](FAQ-and-Troubleshooting)
 * [Glossary](Glossary)
