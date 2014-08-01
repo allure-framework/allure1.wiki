@@ -14,11 +14,11 @@
 > using command line tool 1.3.9 then your Allure adapter version should also be 1.3.x. We guarantee full 
 > compatibility of minor versions (1.3.1 is compatible to 1.3.9, but 1.4.0 is not compatible to 1.3.9).
 
-## Escaping troubles: seeing ```&lt;``` and ```&gt;``` in report but should be ```<``` and ```>``` 
-Titles and names containing these characters are incorrectly escaped.
- 
-**Solution:** You're probably using outdated JAXB implementation. Check that ```com.sun.xml.bind:jaxb-impl``` version 2.2.2 or above is used everywhere in your project.
-
+#### Escaping troubles: seeing ```&lt;``` and ```&gt;``` in report but should be ```<``` and ```>``` 
+> Titles and names containing these characters are incorrectly escaped.
+>  
+> **Solution:** You're probably using outdated JAXB implementation. Check that ```com.sun.xml.bind:jaxb-impl``` version 2.2.2 or above is used everywhere in your project.
+>
 ## I see nothing when opening report page in my browser \ "Access denied" message
 That means that report data failed to load.
 **Possible solutions:**
