@@ -18,8 +18,8 @@
 > Titles and names containing these characters are incorrectly escaped.
 >  
 > **Solution:** You're probably using outdated JAXB implementation. Check that ```com.sun.xml.bind:jaxb-impl``` version 2.2.2 or above is used everywhere in your project.
->
-## I see nothing when opening report page in my browser \ "Access denied" message
+
+#### I see nothing when opening report page in my browser \ "Access denied" message
 That means that report data failed to load.
 **Possible solutions:**
  * When opening report from the local file either open it in Firefox or launch Chrome with **--allow-file-access-from-files** flag. For other browsers you need to enable cross origin requests to local files.
