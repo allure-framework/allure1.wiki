@@ -32,16 +32,16 @@
 > When running Maven build with Allure Maven Plugin you can see the following error:
 > ```
 [INFO] Error getting reports from the plugin 
-'ru.yandex.qatools.allure:allure-maven-plugin:1.3.7':
-Unable to load the mojo 'ru.yandex.qatools.allure:allure-maven-plugin:1.3.7:report' 
-in the plugin 'ru.yandex.qatools.allure:allure-maven-plugin'. A required class is missing: 
-Lorg/apache/maven/plugin/BuildPluginManager; org.apache.maven.plugin.BuildPluginManager
+'ru.yandex.qatools.allure:allure-maven-plugin:1.3.7': Unable to load the mojo 'ru.yandex.qatools.allure:allure-maven-plugin:1.3.7:report' in the plugin 
+'ru.yandex.qatools.allure:allure-maven-plugin'. A required class is missing: 
+Lorg/apache/maven/plugin/BuildPluginManager; 
+org.apache.maven.plugin.BuildPluginManager
 ```
 > **Solution:** you need to use Maven version 3.
 
-## Unsupported major.minor version 51.0
-This error can happen when trying to use any Allure code including examples:
-```
+#### Unsupported major.minor version 51.0
+> This error can happen when trying to use any Allure code including examples:
+> ```
 [ERROR] Failed to execute goal org.apache.maven.plugins:maven-surefire-plugin:2.16:test (default-test) on project allure-testng-example: Execution default-test of goal org.apache.maven.plugins:maven surefire-plugin:2.16:test failed: There was an error in the forked process
 [ERROR] java.lang.UnsupportedClassVersionError: ru/yandex/qatools/allure/testng/AllureTestListener : Unsupported major.minor version 51.0
 [ERROR] at java.lang.ClassLoader.defineClass1(Native Method)
@@ -49,11 +49,11 @@ This error can happen when trying to use any Allure code including examples:
 [ERROR] at java.lang.ClassLoader.defineClass(ClassLoader.java:621)
 [ERROR] at java.security.SecureClassLoader.defineClass(SecureClassLoader.java:141)
 ```
-**Solution:** you need to use Java 1.7+.
+> **Solution:** you need to use Java 1.7+.
 
-## java.lang.NoClassDefFoundError: org/apache/commons/io/Charsets
-This error happens when you're using Apache Commons IO library in your project and your version is below 2.4.
-```
+#### java.lang.NoClassDefFoundError: org/apache/commons/io/Charsets
+> This error happens when you're using Apache Commons IO library in your project and your version is below 2.4.
+> ```
 java.lang.NoClassDefFoundError: org/apache/commons/io/Charsets
 at ru.yandex.qatools.allure.utils.AllureResultsUtils.writeAttachment(AllureResultsUtils.java:95)
 at ru.yandex.qatools.allure.utils.AllureResultsUtils.writeAttachment(AllureResultsUtils.java:86)
@@ -62,4 +62,4 @@ at ru.yandex.qatools.allure.events.MakeAttachEvent.process(MakeAttachEvent.java:
 at ru.yandex.qatools.allure.Allure.fire(Allure.java:54)
 at ru.yandex.qatools.allure.aspects.AllureAttachAspects.attach(AllureAttachAspects.java:35)
 ```
-**Solution:** check that Apache Commons IO 2.4+ is used everywhere in your project.
+> **Solution:** check that Apache Commons IO 2.4+ is used everywhere in your project.
