@@ -31,8 +31,11 @@
 #### "Error getting reports from the plugin..." during Maven build
 > When running Maven build with Allure Maven Plugin you can see the following error:
 > ```
-[INFO] Error getting reports from the plugin 'ru.yandex.qatools.allure:allure-maven-plugin:1.3.7':
-Unable to load the mojo 'ru.yandex.qatools.allure:allure-maven-plugin:1.3.7:report' in the plugin 'ru.yandex.qatools.allure:allure-maven-plugin'. A required class is missing: Lorg/apache/maven/plugin/BuildPluginManager; org.apache.maven.plugin.BuildPluginManager
+[INFO] Error getting reports from the plugin 
+'ru.yandex.qatools.allure:allure-maven-plugin:1.3.7':
+Unable to load the mojo 'ru.yandex.qatools.allure:allure-maven-plugin:1.3.7:report' 
+in the plugin 'ru.yandex.qatools.allure:allure-maven-plugin'. A required class is missing: 
+Lorg/apache/maven/plugin/BuildPluginManager; org.apache.maven.plugin.BuildPluginManager
 ```
 > **Solution:** you need to use Maven version 3.
 
