@@ -1,4 +1,4 @@
-#### XML files created but no steps \ attachments \ parameters are present (mainly Java issue)
+#### XML files created but no steps, attachments and parameters are present (mainly Java issue)
 > You didn't specify -javaagent JVM argument which is mandatory when working with steps, attachments and 
 > parameters because we're using AspectJ to process them.
 >
@@ -28,13 +28,13 @@
 > * If you still experience problems please [email](mailto:allure@yandex-team.ru) us **Debug** section contents and we'll help you to resolve the problem
 > * If your test framework is JUnit - check that you're using version 4. Allure is incompatible with version 3 of JUnit and that's why no data is gathered from tests.
 
-## "Error getting reports from the plugin..." during Maven build
-When running Maven build with Allure Maven Plugin you can see the following error:
-```
+#### "Error getting reports from the plugin..." during Maven build
+> When running Maven build with Allure Maven Plugin you can see the following error:
+> ```
 [INFO] Error getting reports from the plugin 'ru.yandex.qatools.allure:allure-maven-plugin:1.3.7':
 Unable to load the mojo 'ru.yandex.qatools.allure:allure-maven-plugin:1.3.7:report' in the plugin 'ru.yandex.qatools.allure:allure-maven-plugin'. A required class is missing: Lorg/apache/maven/plugin/BuildPluginManager; org.apache.maven.plugin.BuildPluginManager
 ```
-**Solution:** you need to use Maven version 3.
+> **Solution:** you need to use Maven version 3.
 
 ## Unsupported major.minor version 51.0
 This error can happen when trying to use any Allure code including examples:
