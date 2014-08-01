@@ -27,8 +27,9 @@ During this step all information about running tests is saved to XML files of th
 Having XML files created by adapter you can easily generate Allure report with one of the following tools:
 * Use [Allure Command Line Tool](Allure-Command-Line-Interface) to generate report by running a console command
 * Use [Allure Jenkins Plugin](https://wiki.jenkins-ci.org/display/JENKINS/Allure+Plugin) to generate report as [Jenkins](http://jenkins-ci.org/) job artifact
+* Use [Allure Teamcity Plugin](Allure-TeamCity-Plugin) to generate report as [Teamcity]
 * Use [Allure Maven Plugin](Allure-Maven-Plugin) to generate report during Maven build
-* Use [Allure Teamcity Plugin](Allure-TeamCity-Plugin) to generate report as [Teamcity](http://www.jetbrains.com/teamcity/) build artifact
+(http://www.jetbrains.com/teamcity/) build artifact
 
 ### Advanced features
 This section tells about advanced Allure features. For example you can group your tests by stories or features, attach files, distribute assertions over a set of custom steps and so on. All these features are supported by Java test frameworks so we provide only Java examples. Please refer to concrete adapter guide for more details on how it works with the test framework of your choice.
