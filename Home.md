@@ -1,4 +1,4 @@
-**Allure Framework** is a flexible, lightweight multi-language framework for writing self-documenting tests, with the ability to store attachments, such as screenshots, logs and so on.
+**Allure Framework** is a flexible, lightweight multi-language framework for writing self-documented tests. It provides modular architecture and neat web reports with the ability to store attachments, such as screenshots, logs and so on.
 
 [[/img/allure-dashboard.png]]
 
@@ -10,9 +10,12 @@
 * [Upgrading to 1.4](Upgrading-to-1.4)
 
 ## Getting started
-Allure follows the two-step model consisting of two independent steps: **gathering information about tests** and **generating report**.
+Allure follows the **two-steps** model: 
+ 1. **gathering information about tests**
+ 2. **generating report**.
+
 ### Gathering information about tests
-During this step all information about running tests is saved to XML files of the fixed format. To do this we provide so-called **adapters** - small libraries which are attached to concrete test framework and know how to extract test information to XML. Please select one of supported test frameworks for more information:
+During this step all information about running tests is saved to XML files with predifined format. To do this we provide so-called **adapters** - small libraries which are attached to particular test frameworks and know how to extract test information to XML. Please select one of supported test frameworks for more information:
 * [Codeception](https://github.com/allure-framework/allure-codeception)
 * [JUnit 4](JUnit)
 * [Karma](https://github.com/allure-framework/karma-allure-reporter)
@@ -32,7 +35,7 @@ Having XML files created by adapter you can easily generate Allure report with o
 (http://www.jetbrains.com/teamcity/) build artifact
 
 ### Advanced features
-This section tells about advanced Allure features. For example you can group your tests by stories or features, attach files, distribute assertions over a set of custom steps and so on. All these features are supported by Java test frameworks so we provide only Java examples. Please refer to concrete adapter guide for more details on how it works with the test framework of your choice.
+This section tells about advanced Allure features. For example you can group your tests by stories or features, attach files, distribute assertions over a set of custom steps and so on. All these features are supported by Java test frameworks so we provide only Java examples. Please refer to particular adapter guide for more details on how it works with the test framework of your choice.
 * [Steps](Steps)
 * [Attachments](Attachments)
 * [Features & Stories](Features-and-Stories) 
