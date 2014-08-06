@@ -30,7 +30,7 @@ Contains Allure Maven plugin implementation. See the following [page](Allure-Mav
 Stores utility classes and main [XSD](https://github.com/allure-framework/allure-core/blob/master/allure-model/src/main/resources/allure.xsd) file which is used while generating XML results and when validating such XML coming from outside.
  
 ### Allure-report-data
-Contains the implementation of Java Allure report XML files generator. This generator is then used in [Allure CLI](Allure-Command-Line-Interface), [Allure Jenkins Plugin](https://wiki.jenkins-ci.org/display/JENKINS/Allure+Plugin) ,[Allure Maven Plugin](Allure-Maven-Plugin) and [Allure TeamCity Plugin](Allure-TeamCity-Plugin).
+Contains the implementation of Java Allure report XML files generator. This generator is then used in [Allure CLI](Allure-Command-Line-Interface), [Allure Jenkins Plugin](https://wiki.jenkins-ci.org/display/JENKINS/Allure+Plugin) ,[Allure Maven Plugin](Allure-Maven-Plugin) and [Allure TeamCity Plugin](https://github.com/allure-framework/allure-teamcity-plugin).
 
 ### Allure-report-face
 Stores [AngularJs](https://angularjs.org/)-based report user interface.
