@@ -7,13 +7,14 @@ Allure Maven plugin allows to generate Allure report from prepared XML input dat
             <groupId>ru.yandex.qatools.allure</groupId>
             <artifactId>allure-maven-plugin</artifactId>
             <version>${allure.version}</version>
-            <configuration>
-                <outputDirectory>/path/to/generated/report</outputDirectory>
-                <allureResultsDirectory>/path/to/XML</allureResultsDirectory>    
-            </configuration>  
         </plugin>
     </plugins>
 </reporting>
 ```
 
-**NOTE:** ${allure.version} should be defined in your *pom.xml*. The plugin accepts **outputDirectory** and **allureResultsDirectory** options allowing to specify where to look for XML files and where to output the entire report.
+**NOTE:** Property **allure.version** should be defined in your *pom.xml*. 
+
+#### Configuration
+
+* **allureResultsDirectory** - Path to directory with allure results. By default "**${build.outputDirectory}/allre-results**"
+* **outputDirectory** - Path to generated report.
