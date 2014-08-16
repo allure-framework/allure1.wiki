@@ -1,8 +1,16 @@
+#### Allure CLI: java.lang.RuntimeException: java.lang.IllegalArgumentException: Parameter 'directory' is not a directory
+> You should specify path to **directory** containing XML files and not to XML files directly.
+>
+> **Solution:** make sure you launch CLI like the following:
+> ```bash
+> $ allure /path/to/directory/with/xml/files # CLI 2.0+
+> ```
+
 #### XML files created but no steps, attachments and parameters are present (mainly Java issue)
 > You didn't specify -javaagent JVM argument which is mandatory when working with steps, attachments and 
 > parameters because we're using AspectJ to process them.
 >
-> **Solution:**: Make sure the JVM is being launched with **-javaagent path/to/aspectj-weaver.jar**. See 
+> **Solution:**: make sure the JVM is being launched with **-javaagent path/to/aspectj-weaver.jar**. See 
 > [example](https://github.com/allure-examples/allure-junit-example/blob/master/pom.xml) on how this is done 
 > with Maven.
 
