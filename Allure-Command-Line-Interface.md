@@ -33,7 +33,7 @@ $ allure generate /path/to/directory/with/xml/files --outputPath=/path/to/output
 ```
 When using command line tool version 2.0+ you should omit **generate** keyword:
 ```bash
-$ allure /path/to/directory/with/xml/files --outputPath=/path/to/output/directory # CLI 2.0+
+$ allure /path/to/directory/with/xml/files # CLI 2.0+
 ```
 ### Selecting Report Version
 Starting from CLI 2.0 you can specify version of the report to be used using **-v** flag:
