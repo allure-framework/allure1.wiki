@@ -23,6 +23,7 @@ During this step all information about running tests is saved to XML files with 
 * [PyTest](https://github.com/allure-framework/allure-python)
 * [PHPUnit](https://github.com/allure-framework/allure-phpunit)
 * [RSpec](https://github.com/allure-framework/allure-rspec)
+* [Cucumber](https://github.com/allure-framework/allure-cucumber)
 * [ScalaTest](https://github.com/allure-framework/allure-scalatest)
 * [TestNG](TestNG)
 
