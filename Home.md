@@ -1,4 +1,4 @@
-**Allure Framework** is a flexible, lightweight multi-language framework for writing self-documented tests. It provides modular architecture and neat web reports with the ability to store attachments, such as screenshots, logs and so on.
+**Allure Framework** is a flexible lightweight multi-language test report tool with the possibility to add screenshots, logs and so on. It provides modular architecture and neat web reports with the ability to store attachments, such as screenshots, logs and so on.
 
 [[/img/allure-dashboard.png]]
 
