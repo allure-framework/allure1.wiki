@@ -3,7 +3,7 @@
 [[/img/allure-dashboard.png]]
 
 * [An example report](http://teamcity.qatools.ru/repository/download/allure_core_master_release/lastSuccessful/index.html)
-* [Overview with Screenshots](Overview-with-Screenshots)
+* [Allure site](http://allure.qatools.ru/)
 * [FAQ and Troubleshooting](FAQ-and-Troubleshooting)
 * [Latest StackOverflow Questions](http://stackoverflow.com/questions/tagged/allure)
 
