@@ -8,7 +8,7 @@
 * [Latest StackOverflow Questions](http://stackoverflow.com/questions/tagged/allure)
 
 ## Getting started
-Allure follows the **two-steps** model: 
+To use Allure you need to follow only **two steps**: 
  1. **gathering information about tests**
  2. **generating report**.
 
