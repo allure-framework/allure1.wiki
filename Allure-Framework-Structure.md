@@ -2,8 +2,6 @@ This page describes internal structure of Allure Framework and is mainly created
 
 ## Allure Modules
 Allure Framework source code is organized as a standard [Maven](http://maven.apache.org/) multi-module project. Each module is briefly described below.
-### Allure-cli
-Stores source code of Allure command line tool (Allure CLI). This tool is internally using [Airline](https://github.com/airlift/airline) library for parsing command line arguments and [AllureReportGenerator](https://github.com/allure-framework/allure-core/blob/master/allure-report-data/src/main/java/ru/yandex/qatools/allure/data/AllureReportGenerator.java) class to generate report.
 
 ### Allure-e2e
 Stores Allure end-to-end tests. The entire report generation lifecycle is tested:
@@ -17,14 +15,11 @@ Stores annotations (@Attachment, @Step and so on) to be used in Java-based frame
 ### Allure-java-aspects
 Stores the implementation of [AspectJ](http://eclipse.org/aspectj/) aspects. We use aspects for such features as [Steps](Steps) and [Attachments](Attachments) because respective annotations can be present on any method in test code.
  
-### Allure-java-commons
+### Allure-java-adaptor-api
 Contains core Allure classes such as event definitions, lifecycle entry point, exceptions.
 
 ### Allure-junit-adaptor
 Contains Allure adapter for JUnit test framework. See respective [page](JUnit) for details.
-
-### Allure-maven-plugin
-Contains Allure Maven plugin implementation. See the following [page](Allure-Maven-Plugin) for details.
 
 ### Allure-model
 Stores utility classes and main [XSD](https://github.com/allure-framework/allure-core/blob/master/allure-model/src/main/resources/allure.xsd) file which is used while generating XML results and when validating such XML coming from outside.
