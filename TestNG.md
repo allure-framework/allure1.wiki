@@ -60,7 +60,7 @@ $ mvn clean test
 
 ## Ant
 
-See an example project: https://github.com/allure-framework/allure-ant-testng-example
+See an example project: https://github.com/allure-examples/allure-ant-testng-example
 
 You need to declare the following dependencies in **ivy.xml**:
 ```xml
@@ -101,7 +101,7 @@ $ ant
 
 ## Gradle
 
-See an example project: https://github.com/allure-framework/allure-ant-gradle-example
+See an example project: https://github.com/allure-framework/allure-gradle-testng-example
 
 You need to add the following to **build.gradle**:
 ```groovy
