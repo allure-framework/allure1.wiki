@@ -1,4 +1,4 @@
-Allure report can be generated for any JUnit 4 test. **Warning: Allure only supports JUnit 4 or higher. You will get nothing with JUnit 3.** In order to get test results you need:
+Allure report can be generated for any [JUnit](http://junit.org/) 4 test. **Warning: Allure only supports JUnit 4 or higher. You will get nothing with JUnit 3.** In order to get test results you need:
 
 * Add AllureRunListener to JUnit
 * Add AspectJ Weaver and respective properties
@@ -60,4 +60,4 @@ Depending on project layout you can consider adding Allure dependency to test sc
 
 ## Ant
 
-Right now using Allure with Ant is not possible because [RunListener](http://junit.sourceforge.net/javadoc/org/junit/runner/notification/RunListener.html) that we provide is only supported in JUnit 4 whereas even the latest version of Ant requires the implementation of JUnit 3 specific interfaces.
+Right now using Allure with [Ant](http://ant.apache.org/) is not possible because [RunListener](http://junit.sourceforge.net/javadoc/org/junit/runner/notification/RunListener.html) that we provide is only supported in JUnit 4 whereas even the latest version of Ant requires the implementation of JUnit 3 specific interfaces.
