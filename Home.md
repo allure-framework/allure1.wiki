@@ -9,8 +9,8 @@
 
 ## Getting started
 To use Allure you need to take only **two steps**: 
- 1. **gather information about tests**
- 2. **generate report**
+ 1. **Gather information about tests**
+ 2. **Generate report**
 
 ### Gathering information about tests
 During this step all information about running tests is saved to XML files with predifined format. To do this we provide so-called **adapters** - small libraries which are attached to particular test frameworks and know how to extract test information to XML. Please select one of supported test frameworks for more information:
