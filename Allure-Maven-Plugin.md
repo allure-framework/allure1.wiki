@@ -1,4 +1,4 @@
-Allure Maven plugin allows to generate Allure report from prepared XML input data. This plugin doesn't know how to generate XML files - use a respective [adapter](https://github.com/allure-framework/allure-core/wiki#gathering-information-about-tests) for that. To use the plugin simply add it as dependency to reporting section of your **pom.xml** file:
+Allure Maven plugin allows to generate Allure report from prepared XML input data. This plugin doesn't know how to generate XML files - use a respective [adapter](https://github.com/allure-framework/allure-core/wiki#gathering-information-about-tests) for that. To use this plugin simply add it as dependency to reporting section of your **pom.xml** file:
 
 ```xml
 <reporting>
@@ -16,5 +16,5 @@ Allure Maven plugin allows to generate Allure report from prepared XML input dat
 
 #### Configuration
 
-* **allureResultsDirectory** - Path to directory with allure results. By default "**${build.outputDirectory}/allre-results**"
+* **allureResultsDirectory** - Path to directory with Allure XML files. By default "**${build.outputDirectory}/allure-results**"
 * **outputDirectory** - Path to generated report.
