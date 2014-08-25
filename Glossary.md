@@ -43,10 +43,10 @@ A situation in which a test is run and all actual outcomes match the expected ou
 A way to name a collection of tests that we want to run together.
 
 ### Step
-See **Test step**.
+See [Test step](https://github.com/allure-framework/allure-core/wiki/Glossary#test-step).
 
 ### Story
-See **User story**.
+See [User story](https://github.com/allure-framework/allure-core/wiki/Glossary#user-story).
 
 ### System under test (SUT)
 Whatever thing we are testing defined from the perspective of the test, e.g. method, class, object or the entire application.
