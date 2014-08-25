@@ -13,7 +13,7 @@
   * [TestNG](TestNG)
 * Report Generation Tools
   * [Command Line Tool](https://github.com/allure-framework/allure-cli)
-  * [Jenkins Plugin](https://wiki.jenkins-ci.org/display/JENKINS/Allure+Plugin)
+  * [Jenkins Plugin](https://github.com/allure-framework/allure-jenkins-plugin)
   * [Teamcity Plugin](https://github.com/allure-framework/allure-teamcity-plugin)
   * [Bamboo Plugin](https://github.com/allure-framework/allure-bamboo-plugin)
   * [Maven Plugin](https://github.com/allure-framework/allure-maven-plugin)
