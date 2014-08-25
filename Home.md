@@ -1,4 +1,4 @@
-**Allure Framework** is a flexible lightweight multi-language test report tool with the possibility to add screenshots, logs and so on. It provides modular architecture and neat web reports with the ability to store attachments, such as screenshots, logs and so on.
+**Allure Framework** is a flexible lightweight multi-language test report tool with the possibility to add screenshots, logs and so on. It provides modular architecture and neat web reports with the ability to store [attachments](https://github.com/allure-framework/allure-core/wiki/Glossary#attachment), [steps](https://github.com/allure-framework/allure-core/wiki/Glossary#step), [parameters](https://github.com/allure-framework/allure-core/wiki/Glossary#parameter) and many more.
 
 [[/img/allure-dashboard.png]]
 
@@ -9,8 +9,8 @@
 
 ## Getting started
 To use Allure you need to take only **two steps**: 
- 1. **gathering information about tests**
- 2. **generating report**.
+ 1. **gather information about tests**
+ 2. **generate report**
 
 ### Gathering information about tests
 During this step all information about running tests is saved to XML files with predifined format. To do this we provide so-called **adapters** - small libraries which are attached to particular test frameworks and know how to extract test information to XML. Please select one of supported test frameworks for more information:
@@ -33,8 +33,8 @@ Having XML files created by adapter you can easily generate Allure report with o
 * Use [Allure Bamboo Plugin](https://github.com/allure-framework/allure-bamboo-plugin) to generate report as [Atlassian Bamboo](https://www.atlassian.com/software/bamboo) plan artifact
 * Use [Allure Maven Plugin](Allure-Maven-Plugin) to generate report during Maven build
 
-### Advanced features
-This section tells about advanced Allure features. For example you can group your tests by stories or features, attach files, distribute assertions over a set of custom steps and so on. All these features are supported by Java test frameworks so we provide only Java examples. Please refer to particular adapter guide for more details on how it works with the test framework of your choice.
+### Main features
+This section tells about main Allure features. For example you can group your [tests](https://github.com/allure-framework/allure-core/wiki/Glossary#test) by [stories](https://github.com/allure-framework/allure-core/wiki/Glossary#story) or [features](https://github.com/allure-framework/allure-core/wiki/Glossary#feature), [attach files](https://github.com/allure-framework/allure-core/wiki/Glossary#attachment), distribute assertions over a set of custom [steps](https://github.com/allure-framework/allure-core/wiki/Glossary#step) and so on. All these features are supported by Java test frameworks so we here provide only Java examples. Please refer to particular adapter guide for more details on how it works with the test framework of your choice.
 * [Steps](Steps)
 * [Attachments](Attachments)
 * [Features & Stories](Features-and-Stories) 
