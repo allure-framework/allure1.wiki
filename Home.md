@@ -31,7 +31,7 @@ Having XML files created by adapter you can easily generate Allure report with o
 * Use [Allure Jenkins Plugin](https://wiki.jenkins-ci.org/display/JENKINS/Allure+Plugin) to generate report as [Jenkins](http://jenkins-ci.org/) job artifact
 * Use [Allure Teamcity Plugin](https://github.com/allure-framework/allure-teamcity-plugin) to generate report as [Teamcity](http://www.jetbrains.com/teamcity/) job artifact
 * Use [Allure Bamboo Plugin](https://github.com/allure-framework/allure-bamboo-plugin) to generate report as [Atlassian Bamboo](https://www.atlassian.com/software/bamboo) plan artifact
-* Use [Allure Maven Plugin](Allure-Maven-Plugin) to generate report during Maven build
+* Use [Allure Maven Plugin](https://github.com/allure-framework/allure-maven-plugin) to generate report during Maven build
 
 ### Main features
 This section tells about main Allure features. For example you can group your [tests](https://github.com/allure-framework/allure-core/wiki/Glossary#test) by [stories](https://github.com/allure-framework/allure-core/wiki/Glossary#story) or [features](https://github.com/allure-framework/allure-core/wiki/Glossary#feature), [attach files](https://github.com/allure-framework/allure-core/wiki/Glossary#attachment), distribute assertions over a set of custom [steps](https://github.com/allure-framework/allure-core/wiki/Glossary#step) and so on. All these features are supported by Java test frameworks so we here provide only Java examples. Please refer to particular adapter guide for more details on how it works with the test framework of your choice.
