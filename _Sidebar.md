@@ -1,3 +1,4 @@
+* [Home](Home)
 * [Getting started](https://github.com/allure-framework/allure-core/wiki#getting-started)
 * [Glossary](Glossary)
 * Adapters
