@@ -1,6 +1,6 @@
 **Allure Framework** is a flexible lightweight multi-language test report tool with the possibility to add screenshots, logs and so on. It provides modular architecture and neat web reports with the ability to store [attachments](https://github.com/allure-framework/allure-core/wiki/Glossary#attachment), [steps](https://github.com/allure-framework/allure-core/wiki/Glossary#step), [parameters](https://github.com/allure-framework/allure-core/wiki/Glossary#parameter) and many more.
 
-<a href="http://teamcity.qatools.ru/repository/download/allure_core_master_release/lastSuccessful/index.html"><img src="https://github.com/allure-framework/allure-core/wiki/img/allure-dashboard.png" alt="Click to image to see report example"></a>
+<a href="http://teamcity.qatools.ru/repository/download/allure_core_master_release/lastSuccessful/index.html"><img src="https://github.com/allure-framework/allure-core/wiki/img/allure-dashboard.png" alt="Click to image to see report example" border="1px"></a>
 
 * [An example report](http://teamcity.qatools.ru/repository/download/allure_core_master_release/lastSuccessful/index.html)
 * [Official website](http://allure.qatools.ru/)
