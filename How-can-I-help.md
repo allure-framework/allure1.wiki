@@ -14,6 +14,7 @@ When editing the code please configure your preferred IDE to use UTF-8 for all f
 ```bash
 $ mvn clean install
 ```
+Also you should know that we declare minor versions of Allure fully compatible so produced XML format shouldn't change in your pull request. If you would like to introduce changes to XML please [contact us](mailto:allure@yandex-team.ru) before implementing things.
 #### Create an adapter
 If you're using Allure with your preferred testing framework which have no official [adapter](https://github.com/allure-framework/allure-core/wiki#gathering-information-about-tests) we'll be glad to review and officially publish your adapter code. Writing an adapter is as easy as outputting test properties to a particular XML format. We check XML with an XSD file so you can do the same in your language in order to check whether it's correct. Read [creating Allure adapter](Creating-Allure-Adapter) first.
 #### Contribute to project documentation
