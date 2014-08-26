@@ -7,3 +7,7 @@ public void openPageByAddress(String pageAddress) {
      ...
  }
 ```
+## Placeholders
+Step names support the following placeholders:
+* **{N}** where N is a positive integer will be replaced by Nth method argument value. See example above.
+* **{method}** will be replaced by annotated method name e.g. **openPageByAddress**
