@@ -1,5 +1,6 @@
 * [Home](Home)
 * [Getting started](https://github.com/allure-framework/allure-core/wiki#getting-started)
+* [Examples](https://github.com/allure-examples)
 * [Glossary](Glossary)
 * Adapters
   * [Codeception](https://github.com/allure-framework/allure-codeception)
