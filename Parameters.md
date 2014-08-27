@@ -11,4 +11,4 @@ public class TestClass {
 ```
 Any value assigned to such field will be shown in report.
 
-**Note that the initializations of constant fields (static final fields where the initializer is a constant string object or primitive value) are not join points, since Java requires their references to be inlined.**
+**Note:** constant fields (static final) with String or primitive (int, float, long, etc.) value type don't work with @Parameter annotation because of Java implementation particularities.
