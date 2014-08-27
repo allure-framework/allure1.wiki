@@ -5,7 +5,7 @@ public String performedActions(ActionSequence actionSequence) {
     return actionSequence.toString();
 }
 
-@Attachment(name = "Page screenshot", type = "image/png")
+@Attachment(value = "Page screenshot", type = "image/png")
 public byte[] saveScreenshot(byte[] screenShot) {
     return screenShot;
 }
