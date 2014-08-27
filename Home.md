@@ -24,6 +24,7 @@ During this step all information about running tests is saved to XML files with 
 * [RSpec](https://github.com/allure-framework/allure-rspec)
 * [ScalaTest](https://github.com/allure-framework/allure-scalatest)
 * [TestNG](TestNG)
+
 Also see various [examples](https://github.com/allure-examples) on how to use adapters.
 
 ### Generating report
