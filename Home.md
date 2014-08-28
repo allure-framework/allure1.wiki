@@ -6,6 +6,8 @@
 * [Official website](http://allure.qatools.ru/)
 * [FAQ and Troubleshooting](FAQ-and-Troubleshooting)
 * [Latest StackOverflow Questions](http://stackoverflow.com/questions/tagged/allure)
+* [Adapters](https://github.com/allure-framework/allure-core/wiki#gathering-information-about-tests)
+* [Report Generation Tools](https://github.com/allure-framework/allure-core/wiki#generating-report)
 
 ## Getting started
 To use Allure you need to take only **two steps**: 
