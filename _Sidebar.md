@@ -24,7 +24,11 @@
   * [Attachments](Attachments)
   * [Features and Stories](Features-and-Stories)
   * [Parameters](Parameters)
+* Development
+  * [How can I help?](How-can-I-help)
+  * [Allure Framework Structure](Allure-Framework-Structure)
+  * [Creating Allure Adapter](Creating-Allure-Adapter)
+  * [Allure Report Builder](https://github.com/allure-framework/allure-report-builder)
 * [FAQ](FAQ-and-Troubleshooting)
 * [StackOverflow Questions](http://stackoverflow.com/questions/tagged/allure)
-* [How Can I Help?](How-can-I-help)
 * [Upgrading to 1.4](Upgrading-to-1.4)
