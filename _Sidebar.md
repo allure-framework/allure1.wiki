@@ -2,7 +2,7 @@
 * [Getting started](https://github.com/allure-framework/allure-core/wiki#getting-started)
 * [Examples](https://github.com/allure-examples)
 * [Glossary](Glossary)
-* Adapters
+* [Adapters](https://github.com/allure-framework/allure-core/wiki#gathering-information-about-tests)
   * [Codeception](https://github.com/allure-framework/allure-codeception)
   * [Cucumber](https://github.com/allure-framework/allure-cucumber)
   * [JUnit 4](JUnit)
@@ -13,7 +13,7 @@
   * [RSpec](https://github.com/allure-framework/allure-rspec)
   * [ScalaTest](https://github.com/allure-framework/allure-scalatest)
   * [TestNG](TestNG)
-* Report Generation Tools
+* [Report Generation Tools](https://github.com/allure-framework/allure-core/wiki#generating-report)
   * [Command Line Tool](https://github.com/allure-framework/allure-cli)
   * [Jenkins Plugin](https://github.com/allure-framework/allure-jenkins-plugin)
   * [Teamcity Plugin](https://github.com/allure-framework/allure-teamcity-plugin)
