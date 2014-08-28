@@ -19,12 +19,12 @@
   * [Teamcity Plugin](https://github.com/allure-framework/allure-teamcity-plugin)
   * [Bamboo Plugin](https://github.com/allure-framework/allure-bamboo-plugin)
   * [Maven Plugin](https://github.com/allure-framework/allure-maven-plugin)
-* Main Features
+* [Main Features](https://github.com/allure-framework/allure-core/wiki#main-features)
   * [Steps](Steps)
   * [Attachments](Attachments)
   * [Features and Stories](Features-and-Stories)
   * [Parameters](Parameters)
-* Development
+* [Development](https://github.com/allure-framework/allure-core/wiki#development)
   * [How can I help?](How-can-I-help)
   * [Allure Framework Structure](Allure-Framework-Structure)
   * [Creating Allure Adapter](Creating-Allure-Adapter)
