@@ -30,6 +30,7 @@
     </weaver>
  </aspectj>
  ```
+See http://www.eclipse.org/aspectj/doc/released/devguide/ltw-configuration.html for more details.
 
 #### Allure CLI: java.lang.RuntimeException: java.lang.IllegalArgumentException: Parameter 'directory' is not a directory
 > You should specify path to **directory** containing XML files and not to XML files directly.
