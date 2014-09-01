@@ -1,3 +1,36 @@
+#### Java heap space related to org.aspectj.weaver.*
+>You can see the following stacktrace:
+>```
+>java.lang.OutOfMemoryError: Java heap space
+ at java.util.HashMap.createEntry(HashMap.java:869)
+ at java.util.HashMap.addEntry(HashMap.java:856)
+ at java.util.HashMap.put(HashMap.java:484)
+ at java.util.HashSet.add(HashSet.java:217)
+ at org.aspectj.apache.bcel.generic.InstructionHandle.addTargeter(InstructionHandle.java:161)
+ at org.aspectj.apache.bcel.generic.MethodGen.<init>(MethodGen.java:300)
+ at org.aspectj.weaver.bcel.LazyMethodGen.initialize(LazyMethodGen.java:366)
+ at org.aspectj.weaver.bcel.LazyMethodGen.markAsChanged(LazyMethodGen.java:534)
+ at org.aspectj.weaver.bcel.LazyMethodGen.getBody(LazyMethodGen.java:924)
+ at org.aspectj.weaver.bcel.BcelShadow.makeShadowForMethod(BcelShadow.java:679)
+ at org.aspectj.weaver.bcel.BcelShadow.makeMethodExecution(BcelShadow.java:675)
+ at org.aspectj.weaver.bcel.BcelShadow.makeMethodExecution(BcelShadow.java:655)
+ at org.aspectj.weaver.bcel.BcelClassWeaver.match(BcelClassWeaver.java:2618)
+ at org.aspectj.weaver.bcel.BcelClassWeaver.weave(BcelClassWeaver.java:481)
+ at org.aspectj.weaver.bcel.BcelClassWeaver.weave(BcelClassWeaver.java:101)
+ at org.aspectj.weaver.bcel.BcelWeaver.weave(BcelWeaver.java:1691)
+ at org.aspectj.weaver.bcel.BcelWeaver.weaveWithoutDump(BcelWeaver.java:1635)
+ at org.aspectj.weaver.bcel.BcelWeaver.weaveAndNotify(BcelWeaver.java:1400)
+ at org.aspectj.weaver.bcel.BcelWeaver.weave(BcelWeaver.java:1186)
+ ```
+ **Solution**: add the following content to **resources/META-INF/aop.xml**:
+ ```xml
+ <aspectj>
+    <weaver options="">
+        <include within="ru..*"/>
+    </weaver>
+ </aspectj>
+ ```
+
 #### Allure CLI: java.lang.RuntimeException: java.lang.IllegalArgumentException: Parameter 'directory' is not a directory
 > You should specify path to **directory** containing XML files and not to XML files directly.
 >
