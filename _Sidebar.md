@@ -12,6 +12,7 @@
   * [PHPUnit](https://github.com/allure-framework/allure-phpunit)
   * [RSpec](https://github.com/allure-framework/allure-rspec)
   * [ScalaTest](https://github.com/allure-framework/allure-scalatest)
+  * [Specs](https://github.com/allure-framework/allure-specs)
   * [TestNG](TestNG)
 * [Report Generation Tools](https://github.com/allure-framework/allure-core/wiki#generating-report)
   * [Command Line Tool](https://github.com/allure-framework/allure-cli)
