@@ -23,6 +23,7 @@ During this step all information about running tests is saved to XML files with 
 * [PHPUnit](https://github.com/allure-framework/allure-phpunit)
 * [RSpec](https://github.com/allure-framework/allure-rspec)
 * [ScalaTest](https://github.com/allure-framework/allure-scalatest)
+* [Specs](https://github.com/allure-framework/allure-specs)
 * [TestNG](TestNG)
 
 Also see various [examples](https://github.com/allure-examples) on how to use adapters.
