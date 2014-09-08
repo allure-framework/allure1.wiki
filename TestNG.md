@@ -6,7 +6,7 @@ Allure report can be generated for any TestNG test. In order to get test results
 
 ## Maven
 
-See an example project: https://github.com/allure-framework/allure-ant-testng-example
+See an example project: https://github.com/allure-examples/allure-testng-example
 
 You need to add the following to your **pom.xml**:
 ```xml
