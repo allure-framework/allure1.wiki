@@ -24,7 +24,7 @@ public void testSomething() {
 You can also use syntax show above to annotate test suites instead of separate test cases. In that case each test case of this test suite will be linked to the issue specified.
 
 ### Issue tracker URL
-To specify issue tracker url you should use **allure.issues.tracker.pattern** property during report generation (either in allure.properties file or as your build tool property):
+To specify issue tracker url you should use **allure.issues.tracker.pattern** property during report generation (either in **allure.properties** file or as your build tool property):
 ```
 allure.issues.tracker.pattern=http://github.com/allure-framework/allure-core/issues/%s
 ```
