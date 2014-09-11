@@ -3,8 +3,7 @@
 **Issues** are any software problems that are stored in so-called [issue trackers](http://en.wikipedia.org/wiki/Issue_tracking_system). When any of these problems is fixed a test should be normally created to prevent it to appear in future. 
 
 ### How it looks like
-
-<a href="http://teamcity.qatools.ru/repository/download/allure_core_master_release/lastSuccessful/index.html" target="_blank">[[/img/issues.png]]</a>
+[[/img/issues.png]]
 
 ### Annotations
 To link a [test case](https://github.com/allure-framework/allure-core/wiki/Glossary#test-case) or a [test suite](https://github.com/allure-framework/allure-core/wiki/Glossary#test-suite) to such issues you can use **@Issue** annotation. Simply specify issue key like shown below:
