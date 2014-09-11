@@ -28,7 +28,9 @@ You can also use syntax show above to annotate test suites instead of separate t
 
 ### Issue tracker URL
 To specify issue tracker url you should use **allure.issues.tracker.pattern** property during report generation (either in **allure.properties** file or as your build tool property):
-```
+
+```properties
 allure.issues.tracker.pattern=http://github.com/allure-framework/allure-core/issues/%s
 ```
+
 In this pattern **%s** placeholder will be replaced by issue key from annotation.
