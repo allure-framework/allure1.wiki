@@ -4,7 +4,7 @@ Allure allow you to add test **environment** values such as *report name*, *brow
 
 There are several ways to add environment to your report:
 
-1. Save file **environment.xml** in the following format to Allure results directory:
+* Save file **environment.xml** in the following format to Allure results directory:
 
 ```xml
 <qa:environment xmlns:qa="urn:model.commons.qatools.yandex.ru">
@@ -23,7 +23,7 @@ There are several ways to add environment to your report:
 </qa:environment>  
 ```
 
-2. Add properties file **environment.properties** to Allure results directory:
+* Add properties file **environment.properties** to Allure results directory:
 
 ```properties
 my.properties.browser=Firefox
