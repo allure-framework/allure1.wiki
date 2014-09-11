@@ -26,7 +26,8 @@
  ```xml
  <aspectj>
     <weaver options="">
-        <include within="{mask for your classes package, 'ru.yandex.qatools.allure.*' as example}"/>
+        <include within="{mask for your classes package, 
+'ru.yandex.qatools.allure.*' as example}"/>
     </weaver>
  </aspectj>
  ```
