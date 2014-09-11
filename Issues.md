@@ -4,7 +4,7 @@
 
 ### How it looks like
 
-<a href="http://teamcity.qatools.ru/repository/download/allure_core_master_release/lastSuccessful/index.html">[[/img/issues.png]]</a>
+<a href="http://teamcity.qatools.ru/repository/download/allure_core_master_release/lastSuccessful/index.html" target="_blank">[[/img/issues.png]]</a>
 
 ### Annotations
 To link a [test case](https://github.com/allure-framework/allure-core/wiki/Glossary#test-case) or a [test suite](https://github.com/allure-framework/allure-core/wiki/Glossary#test-suite) to such issues you can use **@Issue** annotation. Simply specify issue key like shown below:
