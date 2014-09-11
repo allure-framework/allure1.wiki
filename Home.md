@@ -42,6 +42,7 @@ This section tells about main Allure features. For example you can group your [t
 * [Attachments](Attachments)
 * [Features & Stories](Features-and-Stories) 
 * [Parameters](Parameters)
+* [Environment](Environment)
 * [Issues](Issues)
 
 ## Development
