@@ -1,12 +1,10 @@
-You can add to the allure report some test **environment** such as *report name*, *browser* or *test stand address*:
-
+Allure allow you to add test **environment** values such as *report name*, *browser* or *test server address*:
 [[/img/environment.png]]
+### Usage
 
-### How to add environment to your report
+There are several ways to add environment to your report:
 
-There are few ways to add environment to your report.
-
-Provide file with name matching **.\*environment\\\\.xml** regexp in the following format:
+* Save file **environment.xml** in the following format to Allure results directory:
 
 ```xml
 <qa:environment xmlns:qa="urn:model.commons.qatools.yandex.ru">
@@ -25,9 +23,10 @@ Provide file with name matching **.\*environment\\\\.xml** regexp in the followi
 </qa:environment>  
 ```
 
-Also you can use properties file matches **.\*environment\\\\.properties**
+* Add properties file **environment.properties** to Allure results directory:
 
 ```properties
 my.properties.browser=Firefox
 my.properties.url=http://yandex.ru
 ```
+All specified properties will be shown on the **Overview** page.
