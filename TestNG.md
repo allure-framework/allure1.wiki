@@ -1,12 +1,12 @@
-Allure report can be generated for any TestNG test. In order to get test results you need:
+An Allure report can be generated for any TestNG test. In order to get test results, you need to:
 
-* Add AllureTestListener to TestNG settings
-* Add AspectJ Weaver dependency and its properties
-* Run tests
+* Add AllureTestListener to TestNG settings.
+* Add AspectJ Weaver dependency and its properties.
+* Run tests.
 
 ## Maven
 
-See an example project: https://github.com/allure-examples/allure-testng-example
+See the example project: https://github.com/allure-examples/allure-testng-example
 
 You need to add the following to your **pom.xml**:
 ```xml
@@ -34,7 +34,7 @@ You need to add the following to your **pom.xml**:
                 <argLine>
                     -javaagent:${settings.localRepository}/org/aspectj/aspectjweaver/${aspectj.version}/aspectjweaver-${aspectj.version}.jar
                 </argLine>
-                <!--only for 1.3.* TestNG adapters. Since 1.4.0.RC4 listener adds via ServiceLoader-->
+                <!--only for 1.3.* TestNG adapters. Since 1.4.0.RC4, the listener adds via ServiceLoader-->
                 <properties>
                     <property>
                         <name>listener</name>
@@ -53,14 +53,14 @@ You need to add the following to your **pom.xml**:
     </plugins>
 </build>
 ```
-Then run the build as usually: 
+Then run the build as usual: 
 ```bash
 $ mvn clean test
 ```
 
 ## Ant
 
-See an example project: https://github.com/allure-examples/allure-ant-testng-example
+See the example project: https://github.com/allure-examples/allure-ant-testng-example
 
 You need to declare the following dependencies in **ivy.xml**:
 ```xml
@@ -94,14 +94,14 @@ Then add the following target to **build.xml**:
     </testng>
 </target>
 ```
-Don't forget to specify **build.test-compile** and **build.compile** properties pointing to your software source code and test *.class files respectively. Then launch the build as usually:
+Don't forget to specify **build.test-compile** and **build.compile** properties pointing to your software source code and test *.class files, respectively. Then launch the build as usual:
 ```bash
 $ ant
 ```
 
 ## Gradle
 
-See an example project: https://github.com/allure-framework/allure-gradle-testng-example
+See the example project: https://github.com/allure-framework/allure-gradle-testng-example
 
 You need to add the following to **build.gradle**:
 ```groovy
@@ -123,12 +123,12 @@ test {
     useTestNG()
 }
 ```
-Also you should specify Allure and Aspectj versions in **gradle.properties**:
+You should also specify the Allure and Aspectj versions in **gradle.properties**:
 ```
 aspectjVersion=1.8.0
 allureVersion=1.4.0.RC4
 ```
-Finally to output Allure results to **build** directory (default is **target/allure-results**) you need to place **allure.properties** file to **src/test/resources/**:
+Finally, to output Allure results to the **build** directory (the default is **target/allure-results**), you need to put the **allure.properties** file in **src/test/resources/**:
 ```
 allure.results.directory=build/allure-results
 ```

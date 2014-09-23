@@ -1,12 +1,12 @@
-Allure report can be generated for any [JUnit](http://junit.org/) 4 test. **Warning: Allure only supports JUnit 4 or higher. You will get nothing with JUnit 3.** In order to get test results you need:
+An Allure report can be generated for any [JUnit](http://junit.org/) 4 test. **Warning: Allure only supports JUnit 4 or higher. You will get nothing with JUnit 3.** In order to get test results, you need to:
 
-* Add AllureRunListener to JUnit
-* Add AspectJ Weaver and respective properties
-* Run tests
+* Add AllureRunListener to JUnit.
+* Add AspectJ Weaver and respective properties.
+* Run tests.
 
 ## Maven
 
-See example project: https://github.com/allure-framework/allure-junit-example
+See the example project: https://github.com/allure-framework/allure-junit-example
 
 You need to add the following to your **pom.xml**:
 ```xml
@@ -52,12 +52,12 @@ You need to add the following to your **pom.xml**:
     </plugins>
 </build>
 ```
-Then run the build as usually:
+Then run the build as usual:
 ```bash
 $ mvn clean test
 ```
-Depending on project layout you can consider adding Allure dependency to test scope only.
+Depending on the project layout, you can consider adding Allure dependency to the test scope only.
 
 ## Ant
 
-Right now using Allure with [Ant](http://ant.apache.org/) is not possible because [RunListener](http://junit.sourceforge.net/javadoc/org/junit/runner/notification/RunListener.html) that we provide is only supported in JUnit 4 whereas even the latest version of Ant requires the implementation of JUnit 3 specific interfaces.
+Right now using Allure with [Ant](http://ant.apache.org/) is not possible, because the [RunListener](http://junit.sourceforge.net/javadoc/org/junit/runner/notification/RunListener.html) that we provide is only supported in JUnit 4, whereas even the latest version of Ant requires the implementation of JUnit 3 specific interfaces.

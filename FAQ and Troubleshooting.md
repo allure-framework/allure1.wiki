@@ -34,45 +34,45 @@
 See http://www.eclipse.org/aspectj/doc/released/devguide/ltw-configuration.html for more details.
 
 #### Allure CLI: java.lang.RuntimeException: java.lang.IllegalArgumentException: Parameter 'directory' is not a directory
-> You should specify path to **directory** containing XML files and not to XML files directly.
+> You should specify the path to the **directory** containing XML files, and not to XML files directly.
 >
-> **Solution:** make sure you launch CLI like the following:
+> **Solution:** make sure you launch CLI as follows:
 > ```bash
 > $ allure /path/to/directory/with/xml/files # CLI 2.0+
 > ```
 
-#### XML files created but no steps, attachments and parameters are present (mainly Java issue)
-> You didn't specify -javaagent JVM argument which is mandatory when working with steps, attachments and 
-> parameters because we're using AspectJ to process them.
+#### XML files created but no steps, attachments or parameters are present (mainly a Java issue)
+> You didn't specify the -javaagent JVM argument. This is mandatory when working with steps, attachments and 
+> parameters, because we're using AspectJ to process them.
 >
-> **Solution:**: make sure the JVM is being launched with **-javaagent path/to/aspectj-weaver.jar**. See 
+> **Solution:**: make sure the JVM is being launched with **-javaagent path/to/aspectj-weaver.jar**. See the 
 > [example](https://github.com/allure-examples/allure-junit-example/blob/master/pom.xml) on how this is done 
 > with Maven.
 
-#### XML files are successfully created during test run but no HTML report is then generated
-> This is mainly caused by incompatible versions of Allure adapter and report generator tool (CLI, Maven
+#### XML files are successfully created during the test run but no HTML report is then generated
+> This is mainly caused by incompatible versions of the Allure adapter and report generator tool (CLI, Maven
 > plugin, etc.). Versions 1.3.x and 1.4.x of Allure are using incompatible XML formats.
 > 
-> **Solution:** check that Allure adapter versions equals to Allure report generator version. E.g. if you're 
-> using command line tool 1.3.9 then your Allure adapter version should also be 1.3.x. We guarantee full 
+> **Solution:** check that the Allure adapter version is equal to the Allure report generator version. So if you're 
+> using command line tool 1.3.9, then your Allure adapter version should also be 1.3.x. We guarantee full 
 > compatibility of minor versions (1.3.1 is compatible to 1.3.9, but 1.4.0 is not compatible to 1.3.9).
 
-#### Escaping troubles: seeing ```&lt;``` and ```&gt;``` in report but should be ```<``` and ```>``` 
+#### Escaping troubles: seeing ```&lt;``` and ```&gt;``` in the report instead of ```<``` and ```>``` 
 > Titles and names containing these characters are incorrectly escaped.
 >  
-> **Solution:** You're probably using outdated JAXB implementation. Check that ```com.sun.xml.bind:jaxb-impl``` version 2.2.2 or above is used everywhere in your project.
+> **Solution:** You're probably using outdated JAXB implementation. Check that ```com.sun.xml.bind:jaxb-impl``` version 2.2.2 or later is used everywhere in your project.
 
-#### I see nothing when opening report page in my browser \ "Access denied" message
-> That means that report data failed to load.
+#### I see nothing when opening the report page in my browser \ "Access denied" message
+> This means that report data failed to load.
 > **Possible solutions:**
-> * When opening report from the local file either open it in Firefox or launch Chrome with **--allow-file-access-from-files** flag. For other browsers you need to enable cross origin requests to local files.
-> * Upload report to web server and open it from there
-> * If you get 404 error from remote server then check logs in order to verify that report was built successfully
-> * If you still experience problems please [email](mailto:allure@yandex-team.ru) us **Debug** section contents and we'll help you to resolve the problem
-> * If your test framework is JUnit - check that you're using version 4. Allure is incompatible with version 3 of JUnit and that's why no data is gathered from tests.
+> * When opening the report from the local file, either open it in Firefox or launch Chrome with the **--allow-file-access-from-files** flag. For other browsers, you need to enable cross-origin requests to local files.
+> * Upload the report to the web server and open it from there
+> * If you get a 404 error from the remote server, check logs in order to verify that the report was built successfully.
+> * If you still experience problems, please [email](mailto:allure@yandex-team.ru) us **Debug** section contents and we'll help you to resolve the problem.
+> * If your test framework is JUnit, check that you're using version 4. Allure is incompatible with version 3 of JUnit and that's why no data is gathered from tests.
 
 #### "Error getting reports from the plugin..." during Maven build
-> When running Maven build with Allure Maven Plugin you can see the following error:
+> When running a Maven build with Allure Maven Plugin, you can see the following error:
 > ```
 [INFO] Error getting reports from the plugin 'ru.yandex.qatools.allure:allure-maven-plugin:1.3.7': Unable to load the mojo 'ru.yandex.qatools.allure:allure-maven-plugin:1.3.7:report' in the plugin 'ru.yandex.qatools.allure:allure-maven-plugin'. A required class is missing: Lorg/apache/maven/plugin/BuildPluginManager; org.apache.maven.plugin.BuildPluginManager
 ```
@@ -91,7 +91,7 @@ See http://www.eclipse.org/aspectj/doc/released/devguide/ltw-configuration.html 
 > **Solution:** you need to use Java 1.7+.
 
 #### java.lang.NoClassDefFoundError: org/apache/commons/io/Charsets
-> This error happens when you're using Apache Commons IO library in your project and your version is below 2.4.
+> This error happens when you're using the Apache Commons IO library in your project and your version is below 2.4.
 > ```
 java.lang.NoClassDefFoundError: org/apache/commons/io/Charsets
 at ru.yandex.qatools.allure.utils.AllureResultsUtils.writeAttachment(AllureResultsUtils.java:95)
