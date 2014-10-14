@@ -1,5 +1,9 @@
-#### Can't generate report locally: No implementation for org.eclipse.aether.RepositorySystem was bound.
->Since 1.4.0 Allure required Maven version 3.1.1 or above
+#### Can't generate report locally
+>```
+1) No implementation for org.eclipse.aether.RepositorySystem was bound.
+  while locating ru.yandex.qatools.allure.report.AllureReportMojo
+```
+ **Solution**: Since 1.4.0 Allure required Maven version 3.1.1 or above
 
 #### Java heap space related to org.aspectj.weaver.*
 >You can see the following stacktrace:
