@@ -14,6 +14,14 @@ When editing the code, please configure your preferred IDE to use UTF-8 for all 
 ```bash
 $ mvn clean install
 ```
+
+#### Pull requests 
+
+* Create separate PR for each feature/bug/improvement.
+* PR title should be as clear as possible. In the case of adding new feature PR should contain detailed description. An example https://github.com/allure-framework/allure-core/pull/362 
+* PR should reference an issue An example: "Added @Issues annotation support (fixes #360)".
+* Squash you commits into one. See http://blog.steveklabnik.com/posts/2012-11-08-how-to-squash-commits-in-a-github-pull-request and http://stackoverflow.com/questions/14534397/how-to-squash-all-my-commits-into-one-github
+
 In addition, you should know that we declare minor versions of Allure fully compatible, so the produced XML format shouldn't change in your pull request. If you would like to introduce changes to the XML, please [contact us](mailto:allure@yandex-team.ru) before implementing.
 #### Create an adapter
 If you're using Allure with your preferred testing framework but it has no official [adapter](https://github.com/allure-framework/allure-core/wiki#gathering-information-about-tests), we'll be glad to review and officially publish your adapter code. Writing an adapter is as easy as outputting test properties to a particular XML format. We check XML with an XSD file, so you can do the same in your language in order to check whether it's correct. Read [Creating an Allure adapter](Creating-Allure-Adapter) first.
