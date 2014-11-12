@@ -16,7 +16,7 @@
   * [Specs](https://github.com/allure-framework/allure-specs)
   * [Spock](https://github.com/allure-framework/allure-spock-adaptor)
   * [TestNG](TestNG)
-* [Report Generation Tools](https://github.com/allure-framework/allure-core/wiki#generating-report)
+* [Report Generation Tools](https://github.com/allure-framework/allure-core/wiki#generating-a-report)
   * [Command Line Tool](https://github.com/allure-framework/allure-cli)
   * [Jenkins Plugin](https://github.com/allure-framework/allure-jenkins-plugin)
   * [Teamcity Plugin](https://github.com/allure-framework/allure-teamcity-plugin)
