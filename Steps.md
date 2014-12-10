@@ -2,7 +2,7 @@
 
 In order to define steps in Java code, you need to annotate the respective methods with **@Step** annotation. When not specified, the step name is equal to the annotated method name converted to human-readable format. To define an explicit step name:
 ```java
-@Step("Open '{0}' page.")
+@Step("Open {0} page.")
 public void openPageByAddress(String pageAddress) {
      ...
  }
