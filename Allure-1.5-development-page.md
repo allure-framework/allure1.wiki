@@ -36,3 +36,19 @@
 * Также в `Stats` хранится список `TestCaseInfo`, который содержит тайтл кейса, статус и его лейблы.
 
 Тут еще должны быть файлы `{testSuiteName.xml}`, пока не придумал что с ними делать
+
+#### Немного мыслей
+
+Хочется иметь некоторый список расширений, которые выглядят примерно следующим образом:
+
+```java
+pubic class MyRule implements Converter {
+    public Description convert(Description description) {
+        if (MARKDOWN.equals(description.getType())) {
+            description.setText(new Pegdown().process(description.getText()));
+        }
+        return description;
+    }
+}
+
+```
