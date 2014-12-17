@@ -42,7 +42,7 @@
 Хочется иметь некоторый список расширений, которые выглядят примерно следующим образом:
 
 ```java
-pubic class MyRule implements Converter {
+pubic class DescriptionConverter implements Converter<Description, Description> {
     public Description convert(Description description) {
         if (MARKDOWN.equals(description.getType())) {
             description.setText(new Pegdown().process(description.getText()));
@@ -50,5 +50,7 @@ pubic class MyRule implements Converter {
         return description;
     }
 }
-
 ```
+
+Чтобы такие расширения подгружались автоматически и применялись при трансформации. Но, пока не знаю, как добавить возможность подмены стандартной логики.
+
