@@ -29,3 +29,4 @@
 
 ### Как я вижу себе новую систему генерации
 
+[[/img/allure-report-generation2.png]]
