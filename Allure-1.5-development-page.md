@@ -70,6 +70,7 @@ pubic class DescriptionConverter implements Converter<Description, Description> 
         1. Add duration
         1. Move severity from labels
         1. **NOTE: can load some data using plugins from external systems**
+        1. **NOTE: attachments. We should be able to process attachments during this step. And example - rename each attachment using `sha256`**
     1. Update `TestRunInfo`
 1. Find all providers *[plugins?]*
 1. Execute providers *[we can do it async]*
