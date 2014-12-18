@@ -54,3 +54,22 @@ pubic class DescriptionConverter implements Converter<Description, Description> 
 
 Чтобы такие расширения подгружались автоматически и применялись при трансформации. Но, пока не знаю, как добавить возможность подмены стандартной логики.
 
+#### Немного мыслей 2
+
+1. Find all test cases by pattern in result directories 
+1. Create empty `TestRunInfo` object
+    1. Run start/stop/duration
+    1. Tests statuses. Count of passed/failed etc
+    1. Lists `TestCaseInfo`. 
+        1. Name/title
+        1. Start/stop/duration
+        1. Status
+        1. List of labels 
+1. For each test case:
+    1. Convert to new format *[we can do it async]*
+        1. Add duration
+        1. Move severity from labels
+        1. **NOTE: can load some data using plugins from external systems**
+    1. Update `TestRunInfo`
+1. Find all providers *[plugins?]*
+1. Execute providers *[we can do it async]*
