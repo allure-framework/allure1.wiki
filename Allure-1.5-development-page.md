@@ -60,7 +60,7 @@ pubic class DescriptionConverter implements Converter<Description, Description> 
 1. Create empty `TestRunInfo` object
     1. Run start/stop/duration
     1. Tests statuses. Count of passed/failed etc
-    1. Lists `TestCaseInfo`. 
+    1. List of `TestCaseInfo`. Each element contains the following information 
         1. Name/title
         1. Start/stop/duration
         1. Status
