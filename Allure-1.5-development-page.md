@@ -54,8 +54,6 @@ pubic class DescriptionConverter implements Converter<Description, Description> 
 
 Чтобы такие расширения подгружались автоматически и применялись при трансформации. Но, пока не знаю, как добавить возможность подмены стандартной логики.
 
-#### Немного мыслей 2
-
 ##### Report generation phases
 
 1. Before generation
