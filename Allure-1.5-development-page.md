@@ -56,7 +56,7 @@ pubic class DescriptionConverter implements Converter<Description, Description> 
 
 #### Немного мыслей 2
 
-Фазы генерации
+##### Report generation phases
 
 1. Before generation
 1. Prepare
@@ -64,7 +64,7 @@ pubic class DescriptionConverter implements Converter<Description, Description> 
 1. Execute providers 
 1. After generation
 
-Алгоритм генерации
+##### Report generation algorithm
 
 1. Find all test cases by pattern in result directories 
 1. Create empty `TestRunInfo` object
