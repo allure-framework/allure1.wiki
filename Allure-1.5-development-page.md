@@ -73,3 +73,14 @@ pubic class DescriptionConverter implements Converter<Description, Description> 
     1. Update `TestRunInfo`
 1. Find all providers *[plugins?]*
 1. Execute providers *[we can do it async]*
+
+##### An example of provider logic (*xUnit*)
+
+1. Create `AllureXUnit` object
+1. Copy stats from `TestRunInfo`
+1. Group test cases by suite label
+1. For each group
+    1. Create `AllureTestSuite` object
+    1. Find suite data . By default by pattern in result directories. Can be overloaded/amended using plugins (an example using `@TestId` annotation from TMS)
+    1. Update `AllureTestSuite`
+    
