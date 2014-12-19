@@ -92,4 +92,4 @@ pubic class DescriptionConverter implements Converter<Description, Description> 
     1. Create `AllureTestSuite` object
     1. Find suite data . By default by pattern in result directories. Can be overloaded/amended using plugins (an example using `@TestId` annotation from TMS)
     1. Update `AllureTestSuite`
-    
+1. Serialize `AllureXUnit` to **report** directory
