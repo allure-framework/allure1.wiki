@@ -5,6 +5,7 @@
 * [Adapters](https://github.com/allure-framework/allure-core/wiki#gathering-information-about-tests)
   * [Codeception](https://github.com/allure-framework/allure-codeception)
   * [Cucumber](https://github.com/allure-framework/allure-cucumber)
+  * [Cucumber JVM](https://github.com/allure-framework/allure-cucumber-jvm-adaptor)
   * [JUnit 4](JUnit)
   * [Karma](https://github.com/allure-framework/karma-allure-reporter)
   * [MSTest](https://github.com/allure-framework/allure-mstest-adapter)
