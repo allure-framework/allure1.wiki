@@ -78,6 +78,10 @@ See http://www.eclipse.org/aspectj/doc/released/devguide/ltw-configuration.html 
 > * If you still experience problems, please [email](mailto:allure@yandex-team.ru) us **Debug** section contents and we'll help you to resolve the problem.
 > * If your test framework is JUnit, check that you're using version 4. Allure is incompatible with version 3 of JUnit and that's why no data is gathered from tests.
 
+#### Can't open report by link with file://
+
+> Allure is a rich application and requires addtional resources which cannot be loaded into local file. Please, use `allure open` command from allure-cli or use any web-server to see report on local machine 
+
 #### "Error getting reports from the plugin..." during Maven build
 > When running a Maven build with Allure Maven Plugin, you can see the following error:
 > ```
