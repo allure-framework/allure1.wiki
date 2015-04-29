@@ -19,6 +19,7 @@ In this step, all information about running tests is saved to XML files with a p
 * [Cucumber JVM](https://github.com/allure-framework/allure-cucumber-jvm-adaptor)
 * [JUnit 4](JUnit)
 * [Karma](https://github.com/allure-framework/karma-allure-reporter)
+* [Mocha](https://github.com/allure-framework/mocha-allure-reporter)
 * [MSTest](https://github.com/allure-framework/allure-mstest-adapter)
 * [Nose](https://github.com/allure-framework/allure-nose-adaptor)
 * [NUnit](https://github.com/allure-framework/allure-nunit)
