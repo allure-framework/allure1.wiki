@@ -17,10 +17,10 @@ Any value assigned to such a field will be shown in the report.
 
 #### Parameterized tests
 
-Some test frameworks support parametrized tests, i.e. the same test is executed multiple times with different parameters. Test parameter names and values can be made visible in Allure report.
+Some test frameworks support parametrized tests, i.e. the same test is executed multiple times with different parameters. Test parameter names and values can **be made visible** in Allure report.
 
 ###### TestNG
-You can mark you test method parameters with `@Parameter` annotation:
+Test method parameters can be marked with `@Parameter` annotation:
 ```java
 public void parametrizedTest(@Parameter int age, 
                              @Parameter("Name") String parameter2, 
@@ -28,7 +28,7 @@ public void parametrizedTest(@Parameter int age,
     ...
 }
 ```
-You can define parameter names in following ways:
-- `@Parameter` without arguments - by default parameter names are generated as `arg1`, `arg2`, etc. 
+Parameter names can be defined in following ways:
+- `@Parameter` without arguments - by default parameter names are generated as *arg1*, *arg2*, etc. 
 - `@Parameter` without arguments, but test classes compiled with Java 8 javac -parameters key - parameter names will be taken from variable names in source code.
 - `@Parameter("parameter name")` with argument - you can overwrite options above.
