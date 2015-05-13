@@ -28,6 +28,6 @@ public void parametrizedTest(@Parameter int age,
     ...
 }
 ```
-If parameter name is not defined in `@Parameter` annotation following default names are applied:
+If parameter name is not defined in `@Parameter` annotation following **default names** are used:
 - in Java 7 default parameter naming is used (arg0, arg1, ... )
 - Java 8 allows to keep test method parameter names in class files (needs javac -parameters compilation)
