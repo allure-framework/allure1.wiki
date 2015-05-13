@@ -28,7 +28,6 @@ public void parametrizedTest(@Parameter int age,
     ...
 }
 ```
-Parameter names can be defined in following ways:
-- `@Parameter` without arguments - by default parameter names are generated as *arg1*, *arg2*, etc. 
-- `@Parameter` without arguments, but test classes compiled with Java 8 javac -parameters key - parameter names will be taken from variable names in source code.
-- `@Parameter("parameter name")` with argument - you can overwrite options above.
+If parameter name is not defined in `@Parameter` annotation following default names are applied:
+- in Java 7 default parameter naming is used (arg0, arg1, ... )
+- Java 8 allows to keep test method parameter names in class files (needs javac -parameters compilation)
