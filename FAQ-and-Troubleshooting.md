@@ -69,7 +69,7 @@ See http://www.eclipse.org/aspectj/doc/released/devguide/ltw-configuration.html 
 >  
 > **Solution:** You're probably using outdated JAXB implementation. Check that ```com.sun.xml.bind:jaxb-impl``` version 2.2.2 or later is used everywhere in your project.
 
-#### Endless loading screen when open allure report using Chrome browser.
+#### Endless loading screen when open allure report using Chrome browser
 > See https://github.com/allure-framework/allure-core/wiki/FAQ-and-Troubleshooting#i-see-nothing-when-opening-the-report-page-in-my-browser--access-denied-message
 
 #### I see nothing when opening the report page in my browser \ "Access denied" message
