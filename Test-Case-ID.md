@@ -3,7 +3,7 @@
 **Test Case ID** is reference to test case in so-called [Test Management System](https://en.wikipedia.org/wiki/Test_management) (TMS). It is not allowed to have more than one reference per test case by definition.
 
 ### What it looks like
-[[/img/test-case-id.png]]
+[[http://i.imgur.com/n4YPcCO.png]]
 
 ### Annotations
 To link a [test case](https://github.com/allure-framework/allure-core/wiki/Glossary#test-case) to Test Management System, you can use **@TestCaseId** annotation. Simply specify the test case ID as shown below:
