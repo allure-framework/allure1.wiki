@@ -33,6 +33,7 @@
   * [Parameters](Parameters)
   * [Environment](Environment)
   * [Issues](Issues)
+  * [Test Case ID](Test-Case-ID)
 * [Development](https://github.com/allure-framework/allure-core/wiki#development)
   * [How can I help?](How-can-I-help)
   * [Allure Framework Structure](Allure-Framework-Structure)
