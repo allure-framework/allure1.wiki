@@ -17,11 +17,11 @@ public void testSomething() {
 To specify TMS URL, use the *allure.tests.management.pattern* property **during HTML report generation** (either in the **allure.properties** file or as your build tool property):
 
 - JVM property: 
-`-Dallure.tests.management.pattern=http://tms.yourcompany.com/tms/tests/%s`
+`-Dallure.tests.management.pattern=http://tms.company.com/tests/%s`
 - CI server Allure plugin configuration (supported at least in Jenkins)
 - allure.properties:
 ```properties
-allure.tests.management.pattern=http://tms.yourcompany.com/tms/tests/%s
+allure.tests.management.pattern=http://tms.yourcompany.com/tests/%s
 ```
 
 In this pattern, the **%s** placeholder will be replaced with the test case ID from the annotation.
