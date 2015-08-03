@@ -17,6 +17,7 @@ In this step, all information about running tests is saved to XML files with a p
 * [Codeception](https://github.com/allure-framework/allure-codeception)
 * [Cucumber](https://github.com/allure-framework/allure-cucumber)
 * [Cucumber JVM](https://github.com/allure-framework/allure-cucumber-jvm-adaptor)
+* [Jasmine](https://github.com/allure-framework/allure-jasmine-plugin)
 * [JUnit 4](JUnit)
 * [Karma](https://github.com/allure-framework/karma-allure-reporter)
 * [Mocha](https://github.com/allure-framework/mocha-allure-reporter)
