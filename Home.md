@@ -50,6 +50,7 @@ This section describes the main features of Allure. For example, you can group y
 * [Parameters](Parameters)
 * [Environment](Environment)
 * [Issues](Issues)
+* [Test Case ID](Test-Case-ID)
 
 ## Development
 * [How can I help?](How-can-I-help)
