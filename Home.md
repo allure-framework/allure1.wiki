@@ -2,7 +2,7 @@
 
 <a href="http://teamcity.qatools.ru/repository/download/allure_core_master_release/lastSuccessful/index.html">[[/img/allure-dashboard.png]]</a>
 
-* [An Example Report](http://ci.qatools.ru/job/allure-core_master-deploy/lastSuccessfulBuild/artifact/allure-report-preview/target/allure-report/index.html#/)
+* [An Example Report](http://ci.qatools.ru/job/allure-core_master-deploy/Allure_report/)
 * [Official Website](http://allure.qatools.ru/)
 * [FAQ and Troubleshooting](FAQ-and-Troubleshooting)
 * [Latest StackOverflow Questions](http://stackoverflow.com/questions/tagged/allure)
