@@ -5,6 +5,7 @@
 * [Adapters](https://github.com/allure-framework/allure-core/wiki#gathering-information-about-tests)
   * [Codeception](https://github.com/allure-framework/allure-codeception)
   * [Cucumber](https://github.com/allure-framework/allure-cucumber)
+  * [Cucumber JS](https://github.com/allure-framework/cucumberjs-allure-reporter)
   * [Cucumber JVM](https://github.com/allure-framework/allure-cucumber-jvm-adaptor)
   * [Jasmine](https://github.com/allure-framework/allure-jasmine-plugin)
   * [JUnit 4](JUnit)
