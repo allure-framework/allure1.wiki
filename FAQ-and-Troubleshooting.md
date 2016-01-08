@@ -72,6 +72,8 @@ See http://www.eclipse.org/aspectj/doc/released/devguide/ltw-configuration.html 
 #### Endless loading screen when open allure report using Chrome browser
 > See https://github.com/allure-framework/allure-core/wiki/FAQ-and-Troubleshooting#i-see-nothing-when-opening-the-report-page-in-my-browser--access-denied-message
 
+> Also it could be caused by Jenkins Security. Check that you have the [correct security configuration](http://wiki.qatools.ru/display/AL/Allure+Jenkins+Plugin#AllureJenkinsPlugin-configure-security) in Jenkins with Allure
+
 #### I see nothing when opening the report page in my browser \ "Access denied" message
 > This means that report data failed to load.
 > **Possible solutions:**
