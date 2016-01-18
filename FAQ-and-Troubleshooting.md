@@ -34,7 +34,7 @@
  <aspectj>
     <weaver options="">
         <include within="{mask for your classes package, 
-                         'ru.yandex.qatools.allure.*' as example}"/>
+                         'ru.yandex.qatools.allure..*' as example}"/>
     </weaver>
  </aspectj>
  ```
