@@ -22,7 +22,7 @@
   * [Spock](https://github.com/allure-framework/allure-spock-adaptor)
   * [TestNG](TestNG)
 * [Report Generation Tools](https://github.com/allure-framework/allure-core/wiki#generating-a-report)
-  * [Command Line Tool](https://github.com/allure-framework/allure-cli)
+  * [Command Line Tool](http://wiki.qatools.ru/display/AL/Allure+Commandline)
   * [Jenkins Plugin](https://github.com/jenkinsci/allure-jenkins-plugin)
   * [Teamcity Plugin](https://github.com/allure-framework/allure-teamcity-plugin)
   * [Bamboo Plugin](https://github.com/allure-framework/allure-bamboo-plugin)
