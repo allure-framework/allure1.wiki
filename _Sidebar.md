@@ -27,6 +27,7 @@
   * [Teamcity Plugin](https://github.com/allure-framework/allure-teamcity-plugin)
   * [Bamboo Plugin](https://github.com/allure-framework/allure-bamboo-plugin)
   * [Maven Plugin](https://github.com/allure-framework/allure-maven-plugin)
+  * [Gradle Plugin](https://github.com/d10xa/gradle-allure-plugin)
 * [Main Features](https://github.com/allure-framework/allure-core/wiki#main-features)
   * [Steps](Steps)
   * [Attachments](Attachments)
