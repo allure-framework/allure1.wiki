@@ -42,6 +42,7 @@ Once the XML files have been created by the adapter, you can generate an Allure 
 * Use [Allure Teamcity Plugin](http://wiki.qatools.ru/display/AL/Allure+TeamCity+Plugin) to generate a report as a [Teamcity](http://www.jetbrains.com/teamcity/) job artifact.
 * Use [Allure Bamboo Plugin](https://github.com/allure-framework/allure-bamboo-plugin) to generate a report as an [Atlassian Bamboo](https://www.atlassian.com/software/bamboo) plan artifact.
 * Use [Allure Maven Plugin](http://wiki.qatools.ru/display/AL/Allure+Maven+Plugin) to generate a report during a Maven build.
+* Use [Gradle Allure Plugin](https://github.com/d10xa/gradle-allure-plugin) to generate a report by running Gradle task. 
 
 ## Main features
 This section describes the main features of Allure. For example, you can group your [tests](https://github.com/allure-framework/allure-core/wiki/Glossary#test) by [stories](https://github.com/allure-framework/allure-core/wiki/Glossary#story) or [features](https://github.com/allure-framework/allure-core/wiki/Glossary#feature), [attach files](https://github.com/allure-framework/allure-core/wiki/Glossary#attachment), and distribute assertions over a set of custom [steps](https://github.com/allure-framework/allure-core/wiki/Glossary#step), among other features. All features are supported by Java test frameworks, so we only provide Java examples here. For details on how a particular adapter works with the test framework of your choice, refer to the adapter guide.
