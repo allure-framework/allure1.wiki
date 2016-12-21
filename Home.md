@@ -14,6 +14,7 @@ To use Allure, you only need to complete **two steps**:
 
 ### Gathering information about tests
 In this step, all information about running tests is saved to XML files with a predefined format. For this purpose, we provide so-called **adapters** - small libraries that are attached to particular test frameworks and know how to extract test information to XML. For more information, select one of the supported test frameworks:
+* [Behat](https://github.com/allure-framework/allure-behat-adapter)
 * [Codeception](https://github.com/allure-framework/allure-codeception)
 * [Cucumber](https://github.com/allure-framework/allure-cucumber)
 * [Cucumber JS](https://github.com/allure-framework/cucumberjs-allure-reporter)
@@ -31,6 +32,7 @@ In this step, all information about running tests is saved to XML files with a p
 * [RSpec](https://github.com/allure-framework/allure-rspec)
 * [ScalaTest](https://github.com/allure-framework/allure-scalatest)
 * [Specs](https://github.com/allure-framework/allure-specs)
+* [SpecFlow](https://github.com/allure-framework/allure-specflow-adapter)
 * [Spock](https://github.com/allure-framework/allure-spock-adaptor)
 * [TestNG](TestNG)
 
