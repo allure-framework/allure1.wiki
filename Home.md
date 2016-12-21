@@ -31,8 +31,8 @@ In this step, all information about running tests is saved to XML files with a p
 * [PyTest](https://github.com/allure-framework/allure-python)
 * [RSpec](https://github.com/allure-framework/allure-rspec)
 * [ScalaTest](https://github.com/allure-framework/allure-scalatest)
-* [Specs](https://github.com/allure-framework/allure-specs)
 * [SpecFlow](https://github.com/allure-framework/allure-specflow-adapter)
+* [Specs](https://github.com/allure-framework/allure-specs)
 * [Spock](https://github.com/allure-framework/allure-spock-adaptor)
 * [TestNG](TestNG)
 
