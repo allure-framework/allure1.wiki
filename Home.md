@@ -2,7 +2,7 @@
 
 <a href="http://ci.qatools.ru/job/allure-core_master-deploy/Allure_report/">[[/img/allure-dashboard.png]]</a>
 
-* [An Example Report](http://ci.qatools.ru/job/allure-core_master-deploy/Allure_report/)
+* [An Example Report](https://ci.qameta.io/job/allure1/job/master/Allure_Report/index.html)
 * [Official Website](http://allure.qatools.ru/)
 * [FAQ and Troubleshooting](FAQ-and-Troubleshooting)
 * [Latest StackOverflow Questions](http://stackoverflow.com/questions/tagged/allure)
