@@ -1,3 +1,10 @@
+# Allure 2 is out
+
+Please consider using allure2 instead. The source code of allure 2 available at https://github.com/allure-framework/allure2 , and docs can be found at https://docs.qameta.io/allure/2.0/
+
+## Home
+
+
 **Allure Framework** is a flexible lightweight multi-language test report tool with the possibility to add screenshots, logs and so on. It provides modular architecture and neat web reports with the ability to store [attachments](https://github.com/allure-framework/allure-core/wiki/Glossary#attachment), [steps](https://github.com/allure-framework/allure-core/wiki/Glossary#step), [parameters](https://github.com/allure-framework/allure-core/wiki/Glossary#parameter) and many more.
 
 <a href="http://ci.qatools.ru/job/allure-core_master-deploy/Allure_report/">[[/img/allure-dashboard.png]]</a>
